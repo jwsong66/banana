@@ -1,0 +1,73 @@
+name: Neo4j Import and Artifact
+
+on:
+  workflow_dispatch:
+
+jobs:
+  import-and-dump:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v4
+        with:
+          python-version: '3.11'
+
+      - name: Install prerequisites
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y netcat
+
+      - name: Pull Neo4j image
+        run: |
+          docker pull neo4j:5.14
+
+      - name: Start Neo4j container
+        run: |
+          docker run -d --name neo4j-artifact -e NEO4J_AUTH=neo4j/test -p 7474:7474 -p 7687:7687 neo4j:5.14
+
+      - name: Wait for Neo4j Bolt port
+        run: |
+          for i in {1..60}; do
+            if nc -z localhost 7687; then
+              echo "Bolt port open"; break
+            fi
+            echo "waiting for bolt... $i"; sleep 2
+          done
+
+      - name: Install backend requirements
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r backend/requirements.txt
+
+      - name: Run import script
+        env:
+          NEO4J_URI: bolt://localhost:7687
+          NEO4J_USER: neo4j
+          NEO4J_PASSWORD: test
+        run: |
+          python backend/neo4j_import.py
+
+      - name: Dump Neo4j database
+        run: |
+          docker exec neo4j-artifact /var/lib/neo4j/bin/neo4j-admin dump --database=neo4j --to=/var/lib/neo4j/dump.dump
+          docker cp neo4j-artifact:/var/lib/neo4j/dump.dump ./neo4j_dump.dump
+
+      - name: Upload dump artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: neo4j-dump
+          path: neo4j_dump.dump
+
+      - name: Save container as image and export tar
+        run: |
+          docker commit neo4j-artifact neo4j-with-data:latest
+          docker save -o neo4j_with_data.tar neo4j-with-data:latest
+
+      - name: Upload image artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: neo4j-image-tar
+          path: neo4j_with_data.tar
