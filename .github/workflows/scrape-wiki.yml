@@ -30,7 +30,8 @@ jobs:
       - name: Run MediaWiki scraper
         run: |
           mkdir -p data ontology
-          python backend/scraper_wikipedia_api.py --seeds backend/seeds_zh.txt --lang ${{ github.event.inputs.lang }} --out-csv data/primates_wiki_api_${{ github.event.inputs.lang }}.csv --out-ttl ontology/primates_wiki_api_${{ github.event.inputs.lang }}.ttl --delay 1.0
+          # script and seeds are in repository root in this repo; adjust paths accordingly
+          python scraper_wikipedia_api.py --seeds seeds_zh.txt --lang ${{ github.event.inputs.lang }} --out-csv data/primates_wiki_api_${{ github.event.inputs.lang }}.csv --out-ttl ontology/primates_wiki_api_${{ github.event.inputs.lang }}.ttl --delay 1.0
 
       - name: Upload artifacts
         uses: actions/upload-artifact@v4
