@@ -1,0 +1,38 @@
+{
+  "ontology": {
+    "name": "Primate Ontology",
+    "version": "0.1",
+    "description": "A concise ontology for primate knowledge: species, taxonomy, habitats, behaviors, diet and conservation status.",
+    "classes": {
+      "Species": {"label": "Species", "description": "Taxonomic species-level entity."},
+      "Taxon": {"label": "Taxon", "description": "Taxonomic node (genus, family, order, ...)."},
+      "Habitat": {"label": "Habitat", "description": "Habitat or ecosystem where species occur."},
+      "Behavior": {"label": "Behavior", "description": "Observed behaviors (foraging, tool use, social)."},
+      "Diet": {"label": "Diet", "description": "Dietary category (frugivore, folivore, insectivore, etc.)."},
+      "ConservationStatus": {"label": "ConservationStatus", "description": "IUCN/Trait-based conservation status."},
+      "Image": {"label": "Image", "description": "Media/resource describing the species."}
+    },
+    "properties": {
+      "isKindOf": {"domain": "Species", "range": "Taxon", "description": "Taxonomic parent relationship."},
+      "parentTaxon": {"domain": "Taxon", "range": "Taxon", "description": "Parent taxon (genus->family)."},
+      "liveIn": {"domain": "Species", "range": "Habitat", "description": "Species occurs in habitat."},
+      "hasDiet": {"domain": "Species", "range": "Diet", "description": "Dietary classification."},
+      "preyOn": {"domain": "Species", "range": "Species", "description": "Predation relationship (rare for primates)."},
+      "exhibitsBehavior": {"domain": "Species", "range": "Behavior", "description": "Notable behaviors."},
+      "hasConservationStatus": {"domain": "Species", "range": "ConservationStatus", "description": "IUCN status or similar."},
+      "hasImage": {"domain": "Species", "range": "Image", "description": "Representative image URL."},
+      "scientificName": {"domain": "Species", "range": "string"},
+      "commonName": {"domain": "Species", "range": "string"},
+      "gbifKey": {"domain": "Species", "range": "string"}
+    },
+    "examples": {
+      "Pan troglodytes": {
+        "commonName": "chimpanzee",
+        "scientificName": "Pan troglodytes",
+        "hasDiet": ["omnivore","frugivore"],
+        "liveIn": ["Tropical forest"],
+        "hasConservationStatus": "Endangered"
+      }
+    }
+  }
+}

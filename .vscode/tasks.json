@@ -1,0 +1,111 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    // 任务1: 启动Docker服务
+    {
+      "label": "启动 Docker 服务",
+      "type": "shell",
+      "command": "docker-compose up -d",
+      "group": {
+        "kind": "build",
+        "isDefault": false
+      },
+      "problemMatcher": [],
+      "presentation": {
+        "echo": true,
+        "reveal": "always",
+        "focus": false,
+        "panel": "shared",
+        "showReuseMessage": true,
+        "clear": false
+      }
+    },
+    
+    // 任务2: 停止Docker服务
+    {
+      "label": "停止 Docker 服务",
+      "type": "shell",
+      "command": "docker-compose down",
+      "group": "build",
+      "problemMatcher": []
+    },
+    
+    // 任务3: 启动Python后端
+    {
+      "label": "启动后端服务",
+      "type": "shell",
+      "command": "cd backend; .\\venv\\Scripts\\Activate.ps1; python run.py",
+      "group": {
+        "kind": "build",
+        "isDefault": false
+      },
+      "isBackground": true,
+      "problemMatcher": {
+        "pattern": [
+          {
+            "regexp": ".",
+            "file": 1,
+            "location": 2,
+            "message": 3
+          }
+        ],
+        "background": {
+          "activeOnStart": true,
+          "beginsPattern": ".*Starting development server.*",
+          "endsPattern": ".*Debugger is active.*"
+        }
+      },
+      "presentation": {
+        "reveal": "always",
+        "panel": "new"
+      }
+    },
+    
+    // 任务4: 启动Vue前端
+    {
+      "label": "启动前端服务",
+      "type": "shell",
+      "command": "cd frontend; npm run dev",
+      "group": {
+        "kind": "build",
+        "isDefault": false
+      },
+      "isBackground": true,
+      "problemMatcher": {
+        "pattern": [
+          {
+            "regexp": ".",
+            "file": 1,
+            "location": 2,
+            "message": 3
+          }
+        ],
+        "background": {
+          "activeOnStart": true,
+          "beginsPattern": ".*VITE.*",
+          "endsPattern": ".*ready in.*"
+        }
+      },
+      "presentation": {
+        "reveal": "always",
+        "panel": "new"
+      }
+    },
+    
+    // 任务5: 安装后端依赖
+    {
+      "label": "安装后端依赖",
+      "type": "shell",
+      "command": "cd backend; .\\venv\\Scripts\\Activate.ps1; pip install -r requirements.txt",
+      "group": "build"
+    },
+    
+    // 任务6: 安装前端依赖
+    {
+      "label": "安装前端依赖",
+      "type": "shell",
+      "command": "cd frontend; npm install",
+      "group": "build"
+    }
+  ]
+}

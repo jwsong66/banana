@@ -1,0 +1,9 @@
+subject,predicate,object,source
+Pan troglodytes,gbif_canonicalName,Pan troglodytes,gbif
+Pan troglodytes,gbif_key,5219534,gbif
+Pongo pygmaeus,gbif_canonicalName,Pongo pygmaeus,gbif
+Pongo pygmaeus,gbif_key,5219532,gbif
+Macaca mulatta,gbif_canonicalName,Macaca mulatta,gbif
+Macaca mulatta,gbif_key,2436604,gbif
+Gorilla gorilla,gbif_canonicalName,Gorilla gorilla,gbif
+Gorilla gorilla,gbif_key,2436441,gbif

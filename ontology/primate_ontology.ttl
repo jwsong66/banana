@@ -1,0 +1,84 @@
+@prefix ex: <http://example.org/primate-kg#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+ex: a owl:Ontology ;
+  rdfs:label "Primate Knowledge Graph Ontology" ;
+  rdfs:comment "Ontology for primate KG: species, habitat, behavior, diet and relations." .
+
+### Classes
+ex:Entity a owl:Class ;
+  rdfs:label "Entity" ;
+  rdfs:comment "Generic entity." .
+
+ex:Species a owl:Class ;
+  rdfs:label "Species" ;
+  rdfs:subClassOf ex:Entity ;
+  rdfs:comment "Biological species (taxon) of primate." .
+
+ex:Habitat a owl:Class ;
+  rdfs:label "Habitat" ;
+  rdfs:subClassOf ex:Entity ;
+  rdfs:comment "Habitat or ecosystem." .
+
+ex:Behavior a owl:Class ;
+  rdfs:label "Behavior" ;
+  rdfs:subClassOf ex:Entity ;
+  rdfs:comment "Observed behavior or activity." .
+
+ex:Diet a owl:Class ;
+  rdfs:label "Diet" ;
+  rdfs:subClassOf ex:Entity ;
+  rdfs:comment "Diet category (e.g., frugivore)." .
+
+### Object properties
+ex:isKindOf a owl:ObjectProperty ;
+  rdfs:label "isKindOf" ;
+  rdfs:domain ex:Species ;
+  rdfs:range ex:Species ;
+  rdfs:comment "Taxonomic parent relation." .
+
+ex:livesIn a owl:ObjectProperty ;
+  rdfs:label "livesIn" ;
+  rdfs:domain ex:Species ;
+  rdfs:range ex:Habitat ;
+  rdfs:comment "Species lives in habitat." .
+
+ex:preyOn a owl:ObjectProperty ;
+  rdfs:label "preyOn" ;
+  rdfs:domain ex:Species ;
+  rdfs:range ex:Species ;
+  rdfs:comment "Predation relation." .
+
+ex:hasDiet a owl:ObjectProperty ;
+  rdfs:label "hasDiet" ;
+  rdfs:domain ex:Species ;
+  rdfs:range ex:Diet ;
+  rdfs:comment "Associate species with diet categories." .
+
+ex:dietPrimary a owl:ObjectProperty ;
+  rdfs:label "dietPrimary" ;
+  rdfs:domain ex:Species ;
+  rdfs:range ex:Diet ;
+  rdfs:comment "Primary diet relation (use as main diet)." .
+
+### Datatype properties
+ex:scientificName a owl:DatatypeProperty ;
+  rdfs:label "scientificName" ;
+  rdfs:domain ex:Species ;
+  rdfs:range xsd:string ;
+  rdfs:comment "Canonical scientific name." .
+
+ex:image a owl:DatatypeProperty ;
+  rdfs:label "image" ;
+  rdfs:domain ex:Species ;
+  rdfs:range xsd:string ;
+  rdfs:comment "Image URL." .
+
+ex:gbifKey a owl:DatatypeProperty ;
+  rdfs:label "gbifKey" ;
+  rdfs:domain ex:Species ;
+  rdfs:range xsd:integer ;
+  rdfs:comment "GBIF taxon key." .

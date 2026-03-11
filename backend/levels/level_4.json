@@ -1,0 +1,40 @@
+{
+  "id": 4,
+  "level_number": 4,
+  "title": "生态习性与威胁",
+  "description": "理解灵长类的生态行为与主要威胁，掌握保护要点。",
+  "difficulty": "hard",
+  "reward_coins": 220,
+  "questions": [
+    {
+      "id": 401,
+      "level_id": 4,
+      "question_type": "choice",
+      "question_text": "金丝猴主要栖息在哪类生态系统？",
+      "options": ["温带阔叶林与针阔混交林", "热带雨林", "草原/稀树草原", "湿地/沼泽"],
+      "correct_answer": 0,
+      "explanation": "金丝猴（如川金丝猴、滇金丝猴）主要生活在海拔较高的温带阔叶林或针阔混交林，依赖复杂的森林结构和食物层次。",
+      "points": 10
+    },
+    {
+      "id": 402,
+      "level_id": 4,
+      "question_type": "choice",
+      "question_text": "下列哪项是中国许多灵长类面临的主要威胁？",
+      "options": ["栖息地丧失与破碎化", "自然老化", "过度捕食天敌", "海平面上升"],
+      "correct_answer": 0,
+      "explanation": "栖息地丧失与破碎化是导致物种数量下降的主要原因，此外盗猎和人类干扰也严重威胁许多物种。",
+      "points": 10
+    },
+    {
+      "id": 403,
+      "level_id": 4,
+      "question_type": "choice",
+      "question_text": "许多猕猴类的社会结构最常见的是哪种？",
+      "options": ["多雄-多雌的复杂群体", "独居", "配对终身制", "季节性游荡群体"],
+      "correct_answer": 0,
+      "explanation": "猕猴等灵长类通常表现为多雄多雌的群体，具有等级制度和复杂的社交行为。",
+      "points": 10
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "@context": {
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
+    "ex": "http://example.org/primate-kg#"
+  },
+  "ontology": {
+    "iri": "http://example.org/primate-kg",
+    "label": "Primate Knowledge Graph Ontology",
+    "version": "0.1"
+  },
+  "classes": [
+    {"id": "Species", "label": "Species", "description": "A biological species (taxon) of primate."},
+    {"id": "Habitat", "label": "Habitat", "description": "A habitat or ecosystem where species live."},
+    {"id": "Behavior", "label": "Behavior", "description": "Observed behavior or activity."},
+    {"id": "Diet", "label": "Diet", "description": "Food type or diet category (e.g., frugivore)."},
+    {"id": "Entity", "label": "Entity", "description": "Generic node for miscellaneous entities."}
+  ],
+  "properties": [
+    {"id": "isKindOf", "label": "isKindOf", "domain": "Species", "range": "Species", "description": "Taxonomic parent relation."},
+    {"id": "livesIn", "label": "livesIn", "domain": "Species", "range": "Habitat", "description": "Species lives in habitat."},
+    {"id": "preyOn", "label": "preyOn", "domain": "Species", "range": "Species", "description": "Predation relation."},
+    {"id": "hasDiet", "label": "hasDiet", "domain": "Species", "range": "Diet", "description": "Associate species with diet categories."},
+    {"id": "dietPrimary", "label": "dietPrimary", "domain": "Species", "range": "Diet", "description": "Primary diet flag."},
+    {"id": "scientificName", "label": "scientificName", "domain": "Species", "range": "xsd:string", "description": "Canonical scientific name."},
+    {"id": "image", "label": "image", "domain": "Species", "range": "xsd:string", "description": "Image URL."},
+    {"id": "gbifKey", "label": "gbifKey", "domain": "Species", "range": "xsd:integer", "description": "GBIF taxon key."}
+  ],
+  "examples": {
+    "triple_example": [
+      {"subject": "Pan troglodytes", "predicate": "hasDiet", "object": "Frugivore", "source": "IUCN"},
+      {"subject": "Pan troglodytes", "predicate": "scientificName", "object": "Pan troglodytes", "source": "IUCN"}
+    ]
+  }
+}

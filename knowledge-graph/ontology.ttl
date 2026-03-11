@@ -1,0 +1,38 @@
+@prefix : <http://example.org/primate#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+:PrimateOntology a owl:Ontology ;
+  rdfs:comment "Minimal Turtle/OWL sketch for primate domain" .
+
+:Species a rdfs:Class ;
+  rdfs:label "Species" .
+:Taxon a rdfs:Class ; rdfs:label "Taxon" .
+:Habitat a rdfs:Class ; rdfs:label "Habitat" .
+:Behavior a rdfs:Class ; rdfs:label "Behavior" .
+:Diet a rdfs:Class ; rdfs:label "Diet" .
+:ConservationStatus a rdfs:Class ; rdfs:label "ConservationStatus" .
+:Image a rdfs:Class ; rdfs:label "Image" .
+
+:isKindOf a owl:ObjectProperty ;
+  rdfs:domain :Species ; rdfs:range :Taxon ;
+  rdfs:label "isKindOf" .
+:parentTaxon a owl:ObjectProperty ;
+  rdfs:domain :Taxon ; rdfs:range :Taxon .
+:liveIn a owl:ObjectProperty ; rdfs:domain :Species ; rdfs:range :Habitat .
+:hasDiet a owl:ObjectProperty ; rdfs:domain :Species ; rdfs:range :Diet .
+:preyOn a owl:ObjectProperty ; rdfs:domain :Species ; rdfs:range :Species .
+:exhibitsBehavior a owl:ObjectProperty ; rdfs:domain :Species ; rdfs:range :Behavior .
+:hasConservationStatus a owl:ObjectProperty ; rdfs:domain :Species ; rdfs:range :ConservationStatus .
+:hasImage a owl:ObjectProperty ; rdfs:domain :Species ; rdfs:range :Image .
+
+:scientificName a owl:DatatypeProperty ; rdfs:domain :Species ; rdfs:range xsd:string .
+:commonName a owl:DatatypeProperty ; rdfs:domain :Species ; rdfs:range xsd:string .
+:gbifKey a owl:DatatypeProperty ; rdfs:domain :Species ; rdfs:range xsd:string .
+
+# Example individual
+:chimpanzee a :Species ;
+  :commonName "chimpanzee" ;
+  :scientificName "Pan troglodytes" ;
+  :hasDiet :omnivore .

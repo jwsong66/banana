@@ -1,0 +1,74 @@
+{
+  "373b7d5a-4462-4168-b38a-f65cf7bb953c": {
+    "username": "admin",
+    "email": "admin@banana.com",
+    "password_hash": "scrypt:32768:8:1$nPRI3HMumrFCnO9R$98993b9bc8cde8411b6acf7beedfc068e5a0b5f2f05728fd08939a064c3acdd47c76c0084f145c3cc5609222dc4be198b3963a4d5513965e8729944426a861ed",
+    "nickname": "管理员",
+    "avatar": "default.png",
+    "bio": "",
+    "banana_coins": 750,
+    "unlocked_levels": [
+      1,
+      2,
+      3
+    ],
+    "achievements": [],
+    "total_score": 0,
+    "media_watch": {},
+    "purchased_avatars": [
+      1,
+      2,
+      3
+    ],
+    "current_streak": 4,
+    "created_at": "2026-03-04T10:38:53.709495"
+  },
+  "e1a9a8d8-bf3e-4c3e-84e0-341990600153": {
+    "username": "demo",
+    "email": "demo@banana.com",
+    "password_hash": "scrypt:32768:8:1$DHRDmxfW8qvoa3Pi$244fb9bea79c4d466017ce46d572b38876bf38e8799d88ac42f900c72b2a3835beff96d3d58c272feb178599ad3ca078d07ab11eb31e32a5df683ffa70ad8d62",
+    "nickname": "演示用户",
+    "avatar": "default.png",
+    "bio": "",
+    "banana_coins": 170,
+    "unlocked_levels": [
+      1,
+      2,
+      4
+    ],
+    "achievements": [],
+    "total_score": 0,
+    "media_watch": {
+      "3-1": {
+        "percent": 99.0,
+        "watched_seconds": 59.0,
+        "total_seconds": 60.0,
+        "timestamp": "2026-03-04T11:38:27.610924"
+      }
+    },
+    "purchased_avatars": [
+      1
+    ],
+    "current_streak": 5,
+    "created_at": "2026-03-04T10:38:53.772254"
+  },
+  "4524a0ad-9999-4926-b318-f3cc75b1a27e": {
+    "username": "韩思迪",
+    "email": "demo@qq.com",
+    "password_hash": "scrypt:32768:8:1$W2S4dJtll2Kln7AC$442496451890fb8ba54446d93782dec271c1b8253ad89bf239d322aecb50db579a4038de815a59962dc7ebe945ac89649454448cbb9d9f0b6d24fa2c7c7019e0",
+    "nickname": "42",
+    "avatar": "default.png",
+    "bio": "",
+    "banana_coins": 140,
+    "unlocked_levels": [
+      1,
+      2
+    ],
+    "achievements": [],
+    "total_score": 0,
+    "media_watch": {},
+    "purchased_avatars": [],
+    "current_streak": 0,
+    "created_at": "2026-03-09T09:24:27.004794"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": 5,
+  "level_number": 5,
+  "title": "综合保护挑战",
+  "description": "模拟保护项目，权衡资源分配与保护效果。",
+  "difficulty": "expert",
+  "reward_coins": 260,
+  "questions": [
+    {
+      "id": 501,
+      "level_id": 5,
+      "question_type": "multiple_choice",
+      "question_text": "在有限预算下，以下哪两项措施组合对恢复物种最有可能产生长期效果？",
+      "options": ["反偷猎", "栖息地恢复", "引入外来天敌", "公众教育"],
+      "correct_answer": [1, 3],
+      "explanation": "栖息地恢复与公众教育可以从生态与社会两个层面提高种群恢复的可持续性。",
+      "points": 30
+    },
+    {
+      "id": 502,
+      "level_id": 5,
+      "question_type": "short_answer",
+      "question_text": "简述一个可行的社区参与保护方案（不超过50字）。",
+      "correct_answer": "社区共建巡护+生态补偿",
+      "explanation": "考察对社区参与与激励机制的理解，开放题用于人工评估。",
+      "points": 30
+    },
+    {
+      "id": 503,
+      "level_id": 5,
+      "question_type": "choice",
+      "question_text": "在评估恢复项目效果时，最重要的长期指标是？",
+      "options": ["即时种群数量增长", "栖息地连通性提升", "短期旅游收入", "志愿者人数"],
+      "correct_answer": 1,
+      "explanation": "栖息地连通性提升对长期种群健康至关重要。",
+      "points": 20
+    },
+    {
+      "id": 504,
+      "level_id": 5,
+      "question_type": "choice",
+      "question_text": "下列哪项属于缓解栖息地破碎化的具体做法？",
+      "options": ["建立生态廊道", "增加道路密度", "扩大城市用地", "引导更多放牧"],
+      "correct_answer": 0,
+      "explanation": "建立生态廊道可以连接孤立的栖息地片块，降低基因流断裂风险。",
+      "points": 20
+    }
+  ]
+}

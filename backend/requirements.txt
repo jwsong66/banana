@@ -1,0 +1,7 @@
+Flask==2.3.3
+flask-cors==4.0.0
+flask-restx==1.1.0
+neo4j==5.14.0
+python-dotenv==1.0.0
+rdflib>=6.0
+requests>=2.0

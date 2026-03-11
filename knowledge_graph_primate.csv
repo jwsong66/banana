@@ -1,0 +1,321 @@
+subject,predicate,object,source
+chimpanzee,source,Wikidata:Q4126704,wikidata
+chimpanzee,scientific_name,Pan troglodytes,wikidata
+chimpanzee,taxon_rank_qid,Q7432,wikidata
+chimpanzee,parent_taxon_qid,Q80174,wikidata
+chimpanzee,conservation_status_qid,Q96377276,wikidata
+chimpanzee,image,https://commons.wikimedia.org/wiki/Special:FilePath/013%20Alpha%20male%20chimpanzee%20at%20Kibale%20forest%20National%20Park%20Photo%20by%20Giles%20Laurent.jpg,wikidata
+chimpanzee,diet_snippet,"The chimpanzee (; Pan troglodytes), also simply known as the chimp, is a species of great ape native to the forests and savannahs of tropical Africa",wikipedia_aggressive
+chimpanzee,diet_snippet,"Nearly all chimpanzee populations have been recorded using tools, modifying sticks, rocks, grass and leaves and using them for hunting and acquiring honey, termites, ants, nuts and water",wikipedia_aggressive
+chimpanzee,diet,folivore,normalized
+chimpanzee,diet_snippet,The species has also been found creating sharpened sticks to spear small mammals,wikipedia_aggressive
+chimpanzee,diet_snippet,"The biggest threats to the chimpanzee are habitat loss, poaching, and disease",wikipedia_aggressive
+Bonobo,source,Wikidata:Q19537,wikidata
+Bonobo,scientific_name,Pan paniscus,wikidata
+Bonobo,taxon_rank_qid,Q7432,wikidata
+Bonobo,parent_taxon_qid,Q80174,wikidata
+Bonobo,conservation_status_qid,Q96377276,wikidata
+Bonobo,image,https://commons.wikimedia.org/wiki/Special:FilePath/Les%20bonobos%20utilisent%20certaines%20feuilles%20aux%20vertus%20pharmacologique%20contre%20leurs%20parasites%20intestinaux.jpg,wikidata
+Bonobo,diet_snippet,"The bonobo (; Pan paniscus), also historically called the pygmy chimpanzee (less often the dwarf chimpanzee or gracile chimpanzee), is an endangered great ape and one of the two species making up the genus Pan (the other being the common chimpanzee, Pan troglodytes)",wikipedia_aggressive
+Bonobo,diet_snippet,"It is predominantly frugivorous, compared to the often highly omnivorous diets and hunting of small monkeys, duiker and other antelope exhibited by common chimpanzees",wikipedia_aggressive
+Bonobo,diet,frugivore,normalized
+Bonobo,diet,omnivore,normalized
+Bonobo,diet_snippet,"The species is listed as Endangered on the IUCN Red List and is most threatened by habitat destruction, human population growth and movement (as well as ongoing civil unrest and political infighting), with commercial poaching being, by far, the most prominent threat",wikipedia_aggressive
+Bonobo,diet_snippet,"According to Australian anthropologists Gary Clark and Maciej Henneberg, human ancestors went through a bonobo-like phase featuring reduced aggression and associated anatomical changes, exemplified in Ardipithecus ramidus",wikipedia_aggressive
+Gorilla gorilla,source,Wikidata:Q737838,wikidata
+Gorilla gorilla,scientific_name,Gorilla gorilla,wikidata
+Gorilla gorilla,taxon_rank_qid,Q7432,wikidata
+Gorilla gorilla,parent_taxon_qid,Q36611,wikidata
+Gorilla gorilla,conservation_status_qid,Q219127,wikidata
+Gorilla gorilla,image,https://commons.wikimedia.org/wiki/Special:FilePath/Gorille.jpg,wikidata
+Gorilla gorilla,diet_snippet,"The western gorilla (Gorilla gorilla) is a great ape found in Africa, one of two species of the hominine genus Gorilla",wikipedia_aggressive
+Gorilla gorilla,diet_snippet,"Western gorillas' diets are high in fiber, including leaves, stems, fruit, piths, flowers, bark, invertebrates, and soil",wikipedia_aggressive
+Gorilla gorilla,diet,frugivore,normalized
+Gorilla gorilla,diet,folivore,normalized
+Gorilla gorilla,diet_snippet,"Furthermore, different groups of western gorillas eat differing numbers and species of plants and invertebrates, suggesting they have a food culture",wikipedia_aggressive
+Gorilla gorilla,diet,herbivore,normalized
+Gorilla gorilla,diet_snippet,"Fruit comprises most of the western lowland gorillas' diets when it is abundant, directly influencing their foraging and ranging patterns",wikipedia_aggressive
+Gorilla gorilla,diet_snippet,It belongs to the only genus of great apes native to Asia and is the largest of the three Pongo species,wikipedia_aggressive
+Gorilla gorilla,diet_snippet,"Its diet includes fruits, seeds, flowers, bird eggs, sap and vines",wikipedia_aggressive
+Gorilla gorilla,diet,granivore,normalized
+Gorilla gorilla,diet_snippet,"It is critically endangered, with deforestation, palm oil plantations, and hunting posing a serious threat to its survival",wikipedia_aggressive
+Gorilla gorilla,diet_snippet,Bornean orangutans are highly sexually dimorphic and have several features that differ between males and females,wikipedia_aggressive
+Sumatran orangutan,source,Wikidata:Q543424,wikidata
+Sumatran orangutan,scientific_name,Pongo abelii,wikidata
+Sumatran orangutan,taxon_rank_qid,Q7432,wikidata
+Sumatran orangutan,parent_taxon_qid,Q41050,wikidata
+Sumatran orangutan,conservation_status_qid,Q219127,wikidata
+Sumatran orangutan,image,https://commons.wikimedia.org/wiki/Special:FilePath/Orangutan-Columbus-zoo.JPG,wikidata
+Sumatran orangutan,endemic_to_qid,Q3492,wikidata
+Sumatran orangutan,diet_snippet,"== Evolution == Fossil orangutans in Sumatra from the Pleistocene had similar diets to present day Sumatran orangutans, consisting mainly of soft fruit as evidenced by dental microwear",wikipedia_aggressive
+Sumatran orangutan,diet,frugivore,normalized
+Sumatran orangutan,diet_snippet,"== Behaviour and ecology ==  Compared with the Bornean orangutan, the Sumatran orangutan tends to be more frugivorous and especially insectivorous",wikipedia_aggressive
+Sumatran orangutan,diet,insectivore,normalized
+Sumatran orangutan,diet_snippet,Preferred fruits include figs and jackfruits,wikipedia_aggressive
+Sumatran orangutan,diet_snippet,It will also eat bird eggs and small vertebrates,wikipedia_aggressive
+Macaca mulatta,gbif_canonicalName,Macaca mulatta,gbif
+Macaca mulatta,kingdom,Animalia,gbif
+Macaca mulatta,phylum,Chordata,gbif
+Macaca mulatta,class,Mammalia,gbif
+Macaca mulatta,order,Primates,gbif
+Macaca mulatta,family,Cercopithecidae,gbif
+Macaca mulatta,genus,Macaca,gbif
+Macaca mulatta,species,Macaca mulatta,gbif
+Macaca mulatta,gbif_key,2436604,gbif
+Sumatran orangutan,diet_snippet,"It is native to South, Central, and Southeast Asia and has the widest geographic range of all non-human primates, occupying a great diversity of altitudes and habitats",wikipedia_aggressive
+Sumatran orangutan,diet_snippet,"It is mostly herbivorous, feeding mainly on fruit, but also eating seeds, roots, buds, bark, and cereals",wikipedia_aggressive
+Sumatran orangutan,diet,granivore,normalized
+Sumatran orangutan,diet,herbivore,normalized
+Sumatran orangutan,diet_snippet,Rhesus macaques living in cities also eat human food and trash,wikipedia_aggressive
+Sumatran orangutan,diet_snippet,"It has facilitated many scientific breakthroughs including vaccines for rabies, smallpox, polio, and antiretroviral medication to treat HIV/AIDS",wikipedia_aggressive
+crab-eating macaque,source,Wikidata:Q301676,wikidata
+crab-eating macaque,scientific_name,Macaca fascicularis,wikidata
+crab-eating macaque,taxon_rank_qid,Q7432,wikidata
+crab-eating macaque,parent_taxon_qid,Q177601,wikidata
+crab-eating macaque,conservation_status_qid,Q96377276,wikidata
+crab-eating macaque,image,https://commons.wikimedia.org/wiki/Special:FilePath/Macaca%20fascicularis%2C%20Ubud%20Monkey%20Forest%2C%20Bali%2C%2020220822%201053%200059.jpg,wikidata
+crab-eating macaque,diet_snippet,"The crab-eating macaque (Macaca fascicularis), also known as the long-tailed macaque or cynomolgus macaque, is a cercopithecine primate native to Southeast Asia",wikipedia_aggressive
+crab-eating macaque,diet_snippet,"As a synanthropic species, the crab-eating macaque thrives near human settlements and in secondary forests",wikipedia_aggressive
+crab-eating macaque,diet_snippet,"The crab-eating macaque has developed attributes and roles assigned to them by humans, ranging from cultural perceptions as being smart and adaptive, to being sacred animals, being regarded as vermin and pests, and becoming resources in modern biomedical research",wikipedia_aggressive
+crab-eating macaque,diet_snippet,Crab-eating macaques are omnivorous and frugivorous,wikipedia_aggressive
+crab-eating macaque,diet,frugivore,normalized
+crab-eating macaque,diet,omnivore,normalized
+olive baboon,source,Wikidata:Q208561,wikidata
+olive baboon,scientific_name,Papio anubis,wikidata
+olive baboon,taxon_rank_qid,Q7432,wikidata
+olive baboon,parent_taxon_qid,Q159429,wikidata
+olive baboon,conservation_status_qid,Q211005,wikidata
+olive baboon,image,https://commons.wikimedia.org/wiki/Special:FilePath/Olive%20baboon%20Ngorongoro.jpg,wikidata
+olive baboon,diet_snippet,Females gain protection from threats to themselves and their infants (if they have any),wikipedia_aggressive
+olive baboon,diet_snippet,"While infanticide is a reproductive strategy in males, it is costly for females, which would also explain why infanticide is a rare occurrence in olive baboons yet can be the principal cause of infant mortality in many other baboon subspecies: high-ranking females can simply rebuff a male threatening her infant, making infant-targeted aggression a reproductive disadvantage in olive baboons",wikipedia_aggressive
+olive baboon,diet_snippet,"A male disperses, or leaves his natal group and joins another group, after reaching sexual maturity",wikipedia_aggressive
+olive baboon,diet,folivore,normalized
+olive baboon,diet_snippet,"Higher dominance means better access to mating and earlier access to food, so naturally a great deal of fighting over rank occurs, with younger males constantly trying to rise in position",wikipedia_aggressive
+hamadryas baboon,source,Wikidata:Q189484,wikidata
+hamadryas baboon,scientific_name,Papio hamadryas,wikidata
+hamadryas baboon,taxon_rank_qid,Q7432,wikidata
+hamadryas baboon,parent_taxon_qid,Q159429,wikidata
+hamadryas baboon,conservation_status_qid,Q211005,wikidata
+hamadryas baboon,image,https://commons.wikimedia.org/wiki/Special:FilePath/Hamadryas%20baboon%20%28Papio%20hamadryas%29%20female.jpg,wikidata
+hamadryas baboon,diet_snippet,"Like all baboons, the hamadryas baboon is omnivorous and is adapted to its relatively dry habitat",wikipedia_aggressive
+hamadryas baboon,diet,omnivore,normalized
+hamadryas baboon,diet_snippet,"During the wet seasons, the baboon feeds on a variety of foods, including blossoms, fruits, seeds, grasses, rhizomes, corms, wild roots, tubers, bark, tree gums and leaves from acacia trees",wikipedia_aggressive
+hamadryas baboon,diet,frugivore,normalized
+hamadryas baboon,diet,folivore,normalized
+hamadryas baboon,diet,granivore,normalized
+hamadryas baboon,diet,gumivore,normalized
+hamadryas baboon,diet_snippet,"During the dry season, the baboons eat leaves of the Dobera glabra and sisal leaves",wikipedia_aggressive
+hamadryas baboon,diet_snippet,"Hamadryas baboons also eat eggs, insects, spiders, worms, scorpions, reptiles, birds, and small mammals, including antelope",wikipedia_aggressive
+hamadryas baboon,diet,insectivore,normalized
+Lar Gibbon,source,Wikidata:Q208043,wikidata
+Lar Gibbon,scientific_name,Hylobates lar,wikidata
+Lar Gibbon,taxon_rank_qid,Q7432,wikidata
+Lar Gibbon,parent_taxon_qid,Q878467,wikidata
+Lar Gibbon,conservation_status_qid,Q96377276,wikidata
+Lar Gibbon,image,https://commons.wikimedia.org/wiki/Special:FilePath/Hylobates%20lar%20-%20Kaeng%20Krachan%20WB.jpg,wikidata
+Lar Gibbon,diet_snippet,== Distribution and habitat ==  Lar gibbons have the greatest north-south range of any of the gibbon species,wikipedia_aggressive
+Lar Gibbon,diet_snippet,"syndactylus), pileated gibbons (Hylobates pileatus), purple-faced langurs (Trachypithecus spp",wikipedia_aggressive
+Lar Gibbon,diet_snippet,"== Diet and dentition ==  The lar gibbon is considered frugivorous with fruit constituting 50% of its diet, but leaves (29%) are a substantial part, with insects (13%) and flowers (9%) forming the remainder",wikipedia_aggressive
+Lar Gibbon,diet,insectivore,normalized
+Lar Gibbon,diet,frugivore,normalized
+Lar Gibbon,diet,folivore,normalized
+Lar Gibbon,diet_snippet,"In the wild, lar gibbons will eat a large variety of foods, including figs and other small, sweet fruits, liana fruit, tree fruit and berries, as well as young leaves, buds and flowers, new shoots, vines, vine shoots, and insects, including mantids and wasps, and even birds' eggs",wikipedia_aggressive
+common marmoset,source,Wikidata:Q838947,wikidata
+common marmoset,scientific_name,Callithrix jacchus,wikidata
+common marmoset,taxon_rank_qid,Q7432,wikidata
+common marmoset,parent_taxon_qid,Q384345,wikidata
+common marmoset,conservation_status_qid,Q211005,wikidata
+common marmoset,image,https://commons.wikimedia.org/wiki/Special:FilePath/Wei%C3%9Fb%C3%BCschelaffe%20%28Callithrix%20jacchus%29.jpg,wikidata
+common marmoset,diet_snippet,"Other Callithrix traits shared include enlarged, chisel-shaped incisors and ceca specialized for their diet",wikipedia_aggressive
+common marmoset,diet_snippet,"=== Diet === The common marmoset's claw-like nails, incisor shape, and gut specialization reflect their unique diet, which is primarily made of plant exudates and insects",wikipedia_aggressive
+common marmoset,diet,insectivore,normalized
+common marmoset,diet,herbivore,normalized
+common marmoset,diet_snippet,From 20 to 70% of the marmoset's feeding behavior includes eating exudates,wikipedia_aggressive
+common marmoset,diet_snippet,"They rely on these foods particularly between January and April, when fruit is not abundant",wikipedia_aggressive
+common marmoset,diet,frugivore,normalized
+Saimiri sciureus,source,Wikidata:Q476930,wikidata
+Saimiri sciureus,scientific_name,Saimiri sciureus,wikidata
+Saimiri sciureus,taxon_rank_qid,Q7432,wikidata
+Saimiri sciureus,parent_taxon_qid,Q309200,wikidata
+Saimiri sciureus,conservation_status_qid,Q211005,wikidata
+Saimiri sciureus,image,https://commons.wikimedia.org/wiki/Special:FilePath/Brazilian%20Squirrel%20monkey-%20Bonnet%20House%20%284233828740%29.jpg,wikidata
+Saimiri sciureus,diet_snippet,"sciureus, should also be treated as a separate species",wikipedia_aggressive
+Saimiri sciureus,diet_snippet,"The Guianan squirrel monkey's diet includes insects, seeds, fruit, young leaves, flowers, gum, shoots, nectar, spiders, lizards and bird eggs",wikipedia_aggressive
+Saimiri sciureus,diet,nectarivore,normalized
+Saimiri sciureus,diet,insectivore,normalized
+Saimiri sciureus,diet,frugivore,normalized
+Saimiri sciureus,diet,folivore,normalized
+Saimiri sciureus,diet,granivore,normalized
+Saimiri sciureus,diet,gumivore,normalized
+Saimiri sciureus,diet_snippet,"On at least one occasion one was seen eating a bat, although it does not appear to hunt bats as often as the related Central American squirrel monkey",wikipedia_aggressive
+ring-tailed lemur,source,Wikidata:Q185385,wikidata
+ring-tailed lemur,scientific_name,Lemur catta,wikidata
+ring-tailed lemur,taxon_rank_qid,Q7432,wikidata
+ring-tailed lemur,parent_taxon_qid,Q2340126,wikidata
+ring-tailed lemur,conservation_status_qid,Q96377276,wikidata
+ring-tailed lemur,image,https://commons.wikimedia.org/wiki/Special:FilePath/Lemur%20catta%20001.jpg,wikidata
+ring-tailed lemur,endemic_to_qid,Q1019,wikidata
+ring-tailed lemur,diet_snippet,"It is omnivorous, as well as the most adapted to living terrestrially of the extant lemurs",wikipedia_aggressive
+ring-tailed lemur,diet,omnivore,normalized
+ring-tailed lemur,diet_snippet,"Mutual grooming is another vital aspect of lemur socialization (as with all primates), reaffirming social and familial connections, while also helping rid each other of any potential insects",wikipedia_aggressive
+ring-tailed lemur,diet,insectivore,normalized
+ring-tailed lemur,diet_snippet,"Despite adapting to and breeding easily under captive care (and being the most popular species of lemur in zoos worldwide, with more than 2,000 captive-raised individuals), the wild population of ring-tailed lemur is listed as endangered by the IUCN Red List, due to habitat destruction, local hunting for bushmeat and the exotic pet trade",wikipedia_aggressive
+ring-tailed lemur,diet,carnivore,normalized
+ring-tailed lemur,diet_snippet,Subsequent evolutionary radiation and speciation has created the diversity of Malagasy lemurs seen today,wikipedia_aggressive
+golden snub-nosed monkey,source,Wikidata:Q756080,wikidata
+golden snub-nosed monkey,scientific_name,Rhinopithecus roxellana,wikidata
+golden snub-nosed monkey,taxon_rank_qid,Q7432,wikidata
+golden snub-nosed monkey,parent_taxon_qid,Q549325,wikidata
+golden snub-nosed monkey,conservation_status_qid,Q96377276,wikidata
+golden snub-nosed monkey,image,https://commons.wikimedia.org/wiki/Special:FilePath/Golden%20Snub-nosed%20Monkeys%2C%20Qinling%20Mountains%20-%20China.jpg,wikidata
+golden snub-nosed monkey,endemic_to_qid,Q148,wikidata
+golden snub-nosed monkey,diet_snippet,"Its diet varies markedly with the seasons, but it is primarily a herbivore with lichens being its main food source",wikipedia_aggressive
+golden snub-nosed monkey,diet,herbivore,normalized
+golden snub-nosed monkey,diet_snippet,"Population estimates range from 8,000 to 15,000 and it is threatened by habitat loss",wikipedia_aggressive
+golden snub-nosed monkey,diet_snippet,"== Taxonomy == Biologists presently identify three subspecies of this monkey, which can be distinguished primarily by the length of their tails, as well as by certain skeletal and dental features",wikipedia_aggressive
+golden snub-nosed monkey,diet_snippet,The dense human settlement of much of eastern Sichuan and the Han River valley of southern Shaanxi creates geographical separation between the three subspecies,wikipedia_aggressive
+Rhinopithecus bieti,source,Wikidata:Q1204873,wikidata
+Rhinopithecus bieti,scientific_name,Rhinopithecus bieti,wikidata
+Rhinopithecus bieti,taxon_rank_qid,Q7432,wikidata
+Rhinopithecus bieti,parent_taxon_qid,Q549325,wikidata
+Rhinopithecus bieti,conservation_status_qid,Q96377276,wikidata
+Rhinopithecus bieti,image,https://commons.wikimedia.org/wiki/Special:FilePath/RhinopitecusBieti.jpg,wikidata
+Rhinopithecus bieti,endemic_to_qid,Q148,wikidata
+Myanmar snub-nosed monkey,source,Wikidata:Q1016718,wikidata
+Myanmar snub-nosed monkey,scientific_name,Rhinopithecus strykeri,wikidata
+Myanmar snub-nosed monkey,taxon_rank_qid,Q7432,wikidata
+Myanmar snub-nosed monkey,parent_taxon_qid,Q549325,wikidata
+Myanmar snub-nosed monkey,conservation_status_qid,Q219127,wikidata
+Myanmar snub-nosed monkey,image,https://commons.wikimedia.org/wiki/Special:FilePath/Drawing%20of%20Rhinopithecus%20strykeri.jpg,wikidata
+Myanmar snub-nosed monkey,diet_snippet,"The distinguishing features of the monkey are its fur, beard and tail",wikipedia_aggressive
+Myanmar snub-nosed monkey,diet_snippet,"The lips are prominent, and the nose upturned, allegedly causing the animal to sneeze in rainy weather",wikipedia_aggressive
+Tibetan macaque,source,Wikidata:Q854566,wikidata
+Tibetan macaque,scientific_name,Macaca thibetana,wikidata
+Tibetan macaque,taxon_rank_qid,Q7432,wikidata
+Tibetan macaque,parent_taxon_qid,Q177601,wikidata
+Tibetan macaque,conservation_status_qid,Q719675,wikidata
+Tibetan macaque,image,https://commons.wikimedia.org/wiki/Special:FilePath/Male%20Tibetan%20Macaque.jpg,wikidata
+Tibetan macaque,endemic_to_qid,Q148,wikidata
+Tibetan macaque,diet_snippet,"This diurnal species spends most of its time on the ground, where it forages for leaves, fruit, grass and, to a lesser extent, flowers, seeds, roots and insects",wikipedia_aggressive
+Tibetan macaque,diet,insectivore,normalized
+Tibetan macaque,diet,frugivore,normalized
+Tibetan macaque,diet,folivore,normalized
+Tibetan macaque,diet,granivore,normalized
+Tibetan macaque,diet_snippet,"When available, bamboo shoots, fruits and leaves are particularly favoured",wikipedia_aggressive
+Tibetan macaque,diet_snippet,== Conservation == This species is classified as Near Threatened by the IUCN and is listed on Appendix II of the CITES list,wikipedia_aggressive
+Tibetan macaque,diet_snippet,Its main threats are all human-related,wikipedia_aggressive
+stump-tailed macaque,source,Wikidata:Q266955,wikidata
+stump-tailed macaque,scientific_name,Macaca arctoides,wikidata
+stump-tailed macaque,taxon_rank_qid,Q7432,wikidata
+stump-tailed macaque,parent_taxon_qid,Q177601,wikidata
+stump-tailed macaque,conservation_status_qid,Q278113,wikidata
+stump-tailed macaque,image,https://commons.wikimedia.org/wiki/Special:FilePath/Stump%20tailed%20Macaque%20P1130751%2018.jpg,wikidata
+stump-tailed macaque,diet_snippet,"It is primarily frugivorous but eats many types of vegetation, such as seeds, leaves and roots",wikipedia_aggressive
+stump-tailed macaque,diet,folivore,normalized
+stump-tailed macaque,diet,frugivore,normalized
+stump-tailed macaque,diet,granivore,normalized
+stump-tailed macaque,diet_snippet,"It also hunts freshwater crabs, frogs, bird eggs and insects",wikipedia_aggressive
+stump-tailed macaque,diet,insectivore,normalized
+stump-tailed macaque,diet_snippet,"17β-estradiol levels were significantly greater during summer and fall and progesterone levels were significantly greater during summer, fall and winter",wikipedia_aggressive
+Assam macaque,source,Wikidata:Q738925,wikidata
+Assam macaque,scientific_name,Macaca assamensis,wikidata
+Assam macaque,taxon_rank_qid,Q7432,wikidata
+Assam macaque,parent_taxon_qid,Q177601,wikidata
+Assam macaque,conservation_status_qid,Q719675,wikidata
+Assam macaque,image,https://commons.wikimedia.org/wiki/Special:FilePath/Assamese%20macaque%20adult%20male%20Teesta%20AJTJ%20P1020188.JPG,wikidata
+Assam macaque,diet_snippet,"Since 2008, it has been listed as Near Threatened on the IUCN Red List, as it is experiencing significant declines due to poaching, habitat degradation, and fragmentation",wikipedia_aggressive
+Assam macaque,diet_snippet,"They are omnivorous and feed on fruits, leaves, invertebrates and cereals",wikipedia_aggressive
+Assam macaque,diet,frugivore,normalized
+Assam macaque,diet,folivore,normalized
+Assam macaque,diet,omnivore,normalized
+Assam macaque,diet_snippet,"They preferred maize kernals, followed by potato tubers, but also raided fields with wheat, buckwheat, and millet",wikipedia_aggressive
+Assam macaque,diet_snippet,"== Threats == The threats to this species' habitat include selective logging and various forms of anthropogenic development and activities, alien invasives, hunting and trapping for sport, medicine, food, and the pet trade",wikipedia_aggressive
+Hainan black crested gibbon,source,Wikidata:Q960477,wikidata
+Hainan black crested gibbon,scientific_name,Nomascus hainanus,wikidata
+Hainan black crested gibbon,taxon_rank_qid,Q7432,wikidata
+Hainan black crested gibbon,parent_taxon_qid,Q990943,wikidata
+Hainan black crested gibbon,conservation_status_qid,Q219127,wikidata
+Hainan black crested gibbon,image,https://commons.wikimedia.org/wiki/Special:FilePath/Nomascus%20hainanus%20%28Hainan%20Gibbon%29%20Locomotor%20modes.webp,wikidata
+Hainan black crested gibbon,endemic_to_qid,Q148,wikidata
+Hainan black crested gibbon,diet_snippet,"It feeds on ripe, sugar-rich fruit, such as figs and, at times, leaves, and insects",wikipedia_aggressive
+Hainan black crested gibbon,diet,insectivore,normalized
+Hainan black crested gibbon,diet,frugivore,normalized
+Hainan black crested gibbon,diet,folivore,normalized
+Hainan black crested gibbon,diet_snippet,== Current status == Hainan black-crested gibbons are under grave threat of extinction,wikipedia_aggressive
+Hainan black crested gibbon,diet_snippet,Their two-year interbirth interval is shorter than that of most gibbon species and coincides with the blooming patterns of fruits on the Hainan Islands,wikipedia_aggressive
+Hainan black crested gibbon,diet_snippet,"Along with offering sources of shelter and trees for singing rituals, the primary forests are also home to at least six species of plants eaten by the gibbons",wikipedia_aggressive
+Hainan black crested gibbon,diet,herbivore,normalized
+northern white-cheeked gibbon,source,Wikidata:Q998141,wikidata
+northern white-cheeked gibbon,scientific_name,Nomascus leucogenys,wikidata
+northern white-cheeked gibbon,taxon_rank_qid,Q7432,wikidata
+northern white-cheeked gibbon,parent_taxon_qid,Q990943,wikidata
+northern white-cheeked gibbon,conservation_status_qid,Q219127,wikidata
+northern white-cheeked gibbon,image,https://commons.wikimedia.org/wiki/Special:FilePath/Male%20White-Cheeked%20Gibbon.jpg,wikidata
+northern white-cheeked gibbon,diet_snippet,"They are also more muscular, with heavier thighs and shoulders that suggest a greater bodily strength",wikipedia_aggressive
+northern white-cheeked gibbon,diet_snippet,"However, samples of sweat taken from the axillae and chest possess lower levels of steroids in white-cheeked gibbons than in many other species of ape, suggesting that olfactory signals may be less important in these animals than in their relatives",wikipedia_aggressive
+northern white-cheeked gibbon,diet_snippet,"== Behaviour and diet == The northern white-cheeked gibbon is arboreal in habits, and primarily herbivorous, feeding mainly on fruits, with some leaves, buds, and flowers",wikipedia_aggressive
+northern white-cheeked gibbon,diet,frugivore,normalized
+northern white-cheeked gibbon,diet,folivore,normalized
+northern white-cheeked gibbon,diet,herbivore,normalized
+northern white-cheeked gibbon,diet_snippet,"However, up to 10% of their diet may be composed of insects and other small animals",wikipedia_aggressive
+northern white-cheeked gibbon,diet,insectivore,normalized
+Hoolock tianxing,source,Wikidata:Q28197046,wikidata
+Hoolock tianxing,scientific_name,Hoolock tianxing,wikidata
+Hoolock tianxing,taxon_rank_qid,Q7432,wikidata
+Hoolock tianxing,parent_taxon_qid,Q303166,wikidata
+Hoolock tianxing,conservation_status_qid,Q96377276,wikidata
+Hoolock tianxing,diet_snippet,== Diet == The Skywalker hoolock gibbon is known to consume 36 different botanic species,wikipedia_aggressive
+Hoolock tianxing,diet_snippet,"Their preference is always the fruit of these trees, followed by the leaves, and opting for the stems and flowers last",wikipedia_aggressive
+Hoolock tianxing,diet,frugivore,normalized
+Hoolock tianxing,diet,folivore,normalized
+Hoolock tianxing,diet_snippet,"tianxing are reported to eat more than the males, especially during spring and autumn",wikipedia_aggressive
+Hoolock tianxing,diet_snippet,"== Threats == The Skywalker hoolock gibbon is an endangered species, with less than 150 individuals reported in the wild",wikipedia_aggressive
+François' langur,source,Wikidata:Q545897,wikidata
+François' langur,scientific_name,Trachypithecus francoisi,wikidata
+François' langur,taxon_rank_qid,Q7432,wikidata
+François' langur,parent_taxon_qid,Q1071167,wikidata
+François' langur,parent_taxon_qid,Q20870307,wikidata
+François' langur,conservation_status_qid,Q96377276,wikidata
+François' langur,image,https://commons.wikimedia.org/wiki/Special:FilePath/Trachypithecus%20francoisi%203399.jpg,wikidata
+François' langur,diet_snippet,This is a necessary adaptation for the digestion of its folivorous diet,wikipedia_aggressive
+François' langur,diet,folivore,normalized
+François' langur,diet_snippet,"The upper chamber has a relatively normal pH, to create favorable conditions for bacterial growth",wikipedia_aggressive
+François' langur,diet_snippet,François' langur spends a greater part of its day travelling during the winter (20,wikipedia_aggressive
+François' langur,diet_snippet,Over 50% of François' langur's diet is made up of leaves,wikipedia_aggressive
+Red-shanked douc,source,Wikidata:Q838944,wikidata
+Red-shanked douc,scientific_name,Pygathrix nemaeus,wikidata
+Red-shanked douc,taxon_rank_qid,Q7432,wikidata
+Red-shanked douc,parent_taxon_qid,Q1140604,wikidata
+Red-shanked douc,conservation_status_qid,Q219127,wikidata
+Red-shanked douc,image,https://commons.wikimedia.org/wiki/Special:FilePath/Pygathrix%20nemaeus%20339167163.jpg,wikidata
+Red-shanked douc,diet_snippet,"The species has been declared critically endangered by the International Union for Conservation of Nature, with the main threats being: hunting, habitat loss and pet trade",wikipedia_aggressive
+Red-shanked douc,diet_snippet,"They are folivorous and consume mainly Acacia pruinescens, Ficus racemosa, Millettia nigrescens, Zanthoxylum avicennae and Castanopsis ceratacantha",wikipedia_aggressive
+Red-shanked douc,diet,folivore,normalized
+Red-shanked douc,diet_snippet,Their four-chambered stomachs that allow for bacterial fermentation help them with their high-fiber diet,wikipedia_aggressive
+Red-shanked douc,diet_snippet,The Sơn Trà Nature Reserve on Sơn Trà Mountain in central Vietnam holds the greatest Vietnamese population with approximately 700–1300 individuals,wikipedia_aggressive
+chimpanzee,diet_primary,folivore,merged
+Bonobo,diet_primary,frugivore,merged
+Gorilla gorilla,diet_primary,folivore,merged
+Sumatran orangutan,diet_primary,insectivore,merged
+crab-eating macaque,diet_primary,frugivore,merged
+olive baboon,diet_primary,folivore,merged
+hamadryas baboon,diet_primary,insectivore,merged
+Lar Gibbon,diet_primary,insectivore,merged
+common marmoset,diet_primary,insectivore,merged
+Saimiri sciureus,diet_primary,nectarivore,merged
+ring-tailed lemur,diet_primary,insectivore,merged
+golden snub-nosed monkey,diet_primary,herbivore,merged
+Tibetan macaque,diet_primary,insectivore,merged
+stump-tailed macaque,diet_primary,insectivore,merged
+Assam macaque,diet_primary,folivore,merged
+Hainan black crested gibbon,diet_primary,insectivore,merged
+northern white-cheeked gibbon,diet_primary,insectivore,merged
+Hoolock tianxing,diet_primary,folivore,merged
+François' langur,diet_primary,folivore,merged
+Red-shanked douc,diet_primary,folivore,merged
+Pan troglodytes,gbif_canonicalName,Pan troglodytes,gbif
+Pan troglodytes,gbif_key,5219534,gbif
+Pongo pygmaeus,gbif_canonicalName,Pongo pygmaeus,gbif
+Pongo pygmaeus,gbif_key,5219532,gbif
+Gorilla gorilla,gbif_canonicalName,Gorilla gorilla,gbif
+Gorilla gorilla,gbif_key,2436441,gbif

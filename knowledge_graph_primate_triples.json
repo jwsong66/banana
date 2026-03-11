@@ -1,0 +1,50 @@
+[
+  {
+    "subject": "Pan troglodytes",
+    "predicate": "gbif_canonicalName",
+    "object": "Pan troglodytes",
+    "source": "gbif"
+  },
+  {
+    "subject": "Pan troglodytes",
+    "predicate": "gbif_key",
+    "object": "5219534",
+    "source": "gbif"
+  },
+  {
+    "subject": "Pongo pygmaeus",
+    "predicate": "gbif_canonicalName",
+    "object": "Pongo pygmaeus",
+    "source": "gbif"
+  },
+  {
+    "subject": "Pongo pygmaeus",
+    "predicate": "gbif_key",
+    "object": "5219532",
+    "source": "gbif"
+  },
+  {
+    "subject": "Macaca mulatta",
+    "predicate": "gbif_canonicalName",
+    "object": "Macaca mulatta",
+    "source": "gbif"
+  },
+  {
+    "subject": "Macaca mulatta",
+    "predicate": "gbif_key",
+    "object": "2436604",
+    "source": "gbif"
+  },
+  {
+    "subject": "Gorilla gorilla",
+    "predicate": "gbif_canonicalName",
+    "object": "Gorilla gorilla",
+    "source": "gbif"
+  },
+  {
+    "subject": "Gorilla gorilla",
+    "predicate": "gbif_key",
+    "object": "2436441",
+    "source": "gbif"
+  }
+]

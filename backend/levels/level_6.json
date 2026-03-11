@@ -1,0 +1,39 @@
+{
+  "id": 6,
+  "level_number": 6,
+  "title": "研究与数据解读",
+  "description": "分析监测数据，理解统计结论与保护建议。",
+  "difficulty": "expert",
+  "reward_coins": 300,
+  "questions": [
+    {
+      "id": 601,
+      "level_id": 6,
+      "question_type": "choice",
+      "question_text": "长期监测数据显示某种群呈现波动但总体下降，最可能的解释是？",
+      "options": ["栖息地逐步退化", "采样错误", "短期气候异常", "种群自然波动"],
+      "correct_answer": 0,
+      "explanation": "若长期趋势显示下降，应优先考虑栖息地退化等持续性压力。",
+      "points": 25
+    },
+    {
+      "id": 602,
+      "level_id": 6,
+      "question_type": "choice",
+      "question_text": "在解释相关性时，最需要注意的是？",
+      "options": ["因果关系未必成立", "相关性等同于因果", "相关性总是无意义", "忽略样本大小"],
+      "correct_answer": 0,
+      "explanation": "相关性不等同于因果关系，需谨慎使用控制变量与实验设计支持推断。",
+      "points": 20
+    },
+    {
+      "id": 603,
+      "level_id": 6,
+      "question_type": "short_answer",
+      "question_text": "如果种群监测样本量小，你会采取哪两项措施改进结论可信度？",
+      "correct_answer": "增加样本量+延长监测期",
+      "explanation": "增加样本量与延长监测期可以显著提高统计功效与结果稳健性。",
+      "points": 30
+    }
+  ]
+}

@@ -1,0 +1,203 @@
+@prefix ex: <http://example.org/primate-kg#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ex:species_chimpanzee ex:source "Wikidata:Q4126704" .
+ex:species_chimpanzee ex:scientificName "Pan troglodytes" .
+ex:species_chimpanzee ex:relatedTo "Q7432" .
+ex:species_chimpanzee ex:isKindOf "Q80174" .
+ex:species_chimpanzee ex:relatedTo "Q96377276" .
+ex:species_chimpanzee ex:image "https://commons.wikimedia.org/wiki/Special:FilePath/013%20Alpha%20male%20chimpanzee%20at%20Kibale%20forest%20National%20Park%20Photo%20by%20Giles%20Laurent.jpg" .
+ex:species_chimpanzee ex:relatedTo "The chimpanzee (; Pan troglodytes), also simply known as the chimp, is a species of great ape native to the forests and savannahs of tropical Africa" .
+ex:species_chimpanzee ex:relatedTo "Nearly all chimpanzee populations have been recorded using tools, modifying sticks, rocks, grass and leaves and using them for hunting and acquiring honey, termites, ants, nuts and water" .
+ex:species_chimpanzee ex:hasDiet ex:diet_folivore .
+ex:diet_folivore rdfs:label "folivore" .
+ex:species_chimpanzee ex:relatedTo "The species has also been found creating sharpened sticks to spear small mammals" .
+ex:species_chimpanzee ex:relatedTo "The biggest threats to the chimpanzee are habitat loss, poaching, and disease" .
+ex:species_Bonobo ex:source "Wikidata:Q19537" .
+ex:species_Bonobo ex:scientificName "Pan paniscus" .
+ex:species_Bonobo ex:relatedTo "Q7432" .
+ex:species_Bonobo ex:isKindOf "Q80174" .
+ex:species_Bonobo ex:relatedTo "Q96377276" .
+ex:species_Bonobo ex:image "https://commons.wikimedia.org/wiki/Special:FilePath/Les%20bonobos%20utilisent%20certaines%20feuilles%20aux%20vertus%20pharmacologique%20contre%20leurs%20parasites%20intestinaux.jpg" .
+ex:species_Bonobo ex:relatedTo "The bonobo (; Pan paniscus), also historically called the pygmy chimpanzee (less often the dwarf chimpanzee or gracile chimpanzee), is an endangered great ape and one of the two species making up the genus Pan (the other being the common chimpanzee, Pan troglodytes)" .
+ex:species_Bonobo ex:relatedTo "It is predominantly frugivorous, compared to the often highly omnivorous diets and hunting of small monkeys, duiker and other antelope exhibited by common chimpanzees" .
+ex:species_Bonobo ex:hasDiet ex:diet_frugivore .
+ex:diet_frugivore rdfs:label "frugivore" .
+ex:species_Bonobo ex:hasDiet ex:diet_omnivore .
+ex:diet_omnivore rdfs:label "omnivore" .
+ex:species_Bonobo ex:relatedTo "The species is listed as Endangered on the IUCN Red List and is most threatened by habitat destruction, human population growth and movement (as well as ongoing civil unrest and political infighting), with commercial poaching being, by far, the most prominent threat" .
+ex:species_Bonobo ex:relatedTo "According to Australian anthropologists Gary Clark and Maciej Henneberg, human ancestors went through a bonobo-like phase featuring reduced aggression and associated anatomical changes, exemplified in Ardipithecus ramidus" .
+ex:species_Gorilla_gorilla ex:source "Wikidata:Q737838" .
+ex:species_Gorilla_gorilla ex:scientificName "Gorilla gorilla" .
+ex:species_Gorilla_gorilla ex:relatedTo "Q7432" .
+ex:species_Gorilla_gorilla ex:isKindOf "Q36611" .
+ex:species_Gorilla_gorilla ex:relatedTo "Q219127" .
+ex:species_Gorilla_gorilla ex:image "https://commons.wikimedia.org/wiki/Special:FilePath/Gorille.jpg" .
+ex:species_Gorilla_gorilla ex:relatedTo "The western gorilla (Gorilla gorilla) is a great ape found in Africa, one of two species of the hominine genus Gorilla" .
+ex:species_Gorilla_gorilla ex:relatedTo "Western gorillas' diets are high in fiber, including leaves, stems, fruit, piths, flowers, bark, invertebrates, and soil" .
+ex:species_Gorilla_gorilla ex:hasDiet ex:diet_frugivore .
+ex:diet_frugivore rdfs:label "frugivore" .
+ex:species_Gorilla_gorilla ex:hasDiet ex:diet_folivore .
+ex:diet_folivore rdfs:label "folivore" .
+ex:species_Gorilla_gorilla ex:relatedTo "Furthermore, different groups of western gorillas eat differing numbers and species of plants and invertebrates, suggesting they have a food culture" .
+ex:species_Gorilla_gorilla ex:hasDiet ex:diet_herbivore .
+ex:diet_herbivore rdfs:label "herbivore" .
+ex:species_Gorilla_gorilla ex:relatedTo "Fruit comprises most of the western lowland gorillas' diets when it is abundant, directly influencing their foraging and ranging patterns" .
+ex:species_Gorilla_gorilla ex:relatedTo "It belongs to the only genus of great apes native to Asia and is the largest of the three Pongo species" .
+ex:species_Gorilla_gorilla ex:relatedTo "Its diet includes fruits, seeds, flowers, bird eggs, sap and vines" .
+ex:species_Gorilla_gorilla ex:hasDiet ex:diet_granivore .
+ex:diet_granivore rdfs:label "granivore" .
+ex:species_Gorilla_gorilla ex:relatedTo "It is critically endangered, with deforestation, palm oil plantations, and hunting posing a serious threat to its survival" .
+ex:species_Gorilla_gorilla ex:relatedTo "Bornean orangutans are highly sexually dimorphic and have several features that differ between males and females" .
+ex:species_Sumatran_orangutan ex:source "Wikidata:Q543424" .
+ex:species_Sumatran_orangutan ex:scientificName "Pongo abelii" .
+ex:species_Sumatran_orangutan ex:relatedTo "Q7432" .
+ex:species_Sumatran_orangutan ex:isKindOf "Q41050" .
+ex:species_Sumatran_orangutan ex:relatedTo "Q219127" .
+ex:species_Sumatran_orangutan ex:image "https://commons.wikimedia.org/wiki/Special:FilePath/Orangutan-Columbus-zoo.JPG" .
+ex:species_Sumatran_orangutan ex:relatedTo "Q3492" .
+ex:species_Sumatran_orangutan ex:relatedTo "== Evolution == Fossil orangutans in Sumatra from the Pleistocene had similar diets to present day Sumatran orangutans, consisting mainly of soft fruit as evidenced by dental microwear" .
+ex:species_Sumatran_orangutan ex:hasDiet ex:diet_frugivore .
+ex:diet_frugivore rdfs:label "frugivore" .
+ex:species_Sumatran_orangutan ex:relatedTo "== Behaviour and ecology ==  Compared with the Bornean orangutan, the Sumatran orangutan tends to be more frugivorous and especially insectivorous" .
+ex:species_Sumatran_orangutan ex:hasDiet ex:diet_insectivore .
+ex:diet_insectivore rdfs:label "insectivore" .
+ex:species_Sumatran_orangutan ex:relatedTo "Preferred fruits include figs and jackfruits" .
+ex:species_Sumatran_orangutan ex:relatedTo "It will also eat bird eggs and small vertebrates" .
+ex:species_Macaca_mulatta ex:relatedTo "Macaca mulatta" .
+ex:species_Macaca_mulatta ex:relatedTo "Animalia" .
+ex:species_Macaca_mulatta ex:relatedTo "Chordata" .
+ex:species_Macaca_mulatta ex:relatedTo "Mammalia" .
+ex:species_Macaca_mulatta ex:relatedTo "Primates" .
+ex:species_Macaca_mulatta ex:relatedTo "Cercopithecidae" .
+ex:species_Macaca_mulatta ex:relatedTo "Macaca" .
+ex:species_Macaca_mulatta ex:relatedTo "Macaca mulatta" .
+ex:species_Macaca_mulatta ex:gbifKey 2436604 .
+ex:species_Sumatran_orangutan ex:relatedTo "It is native to South, Central, and Southeast Asia and has the widest geographic range of all non-human primates, occupying a great diversity of altitudes and habitats" .
+ex:species_Sumatran_orangutan ex:relatedTo "It is mostly herbivorous, feeding mainly on fruit, but also eating seeds, roots, buds, bark, and cereals" .
+ex:species_Sumatran_orangutan ex:hasDiet ex:diet_granivore .
+ex:diet_granivore rdfs:label "granivore" .
+ex:species_Sumatran_orangutan ex:hasDiet ex:diet_herbivore .
+ex:diet_herbivore rdfs:label "herbivore" .
+ex:species_Sumatran_orangutan ex:relatedTo "Rhesus macaques living in cities also eat human food and trash" .
+ex:species_Sumatran_orangutan ex:relatedTo "It has facilitated many scientific breakthroughs including vaccines for rabies, smallpox, polio, and antiretroviral medication to treat HIV/AIDS" .
+ex:species_crab-eating_macaque ex:source "Wikidata:Q301676" .
+ex:species_crab-eating_macaque ex:scientificName "Macaca fascicularis" .
+ex:species_crab-eating_macaque ex:relatedTo "Q7432" .
+ex:species_crab-eating_macaque ex:isKindOf "Q177601" .
+ex:species_crab-eating_macaque ex:relatedTo "Q96377276" .
+ex:species_crab-eating_macaque ex:image "https://commons.wikimedia.org/wiki/Special:FilePath/Macaca%20fascicularis%2C%20Ubud%20Monkey%20Forest%2C%20Bali%2C%2020220822%201053%200059.jpg" .
+ex:species_crab-eating_macaque ex:relatedTo "The crab-eating macaque (Macaca fascicularis), also known as the long-tailed macaque or cynomolgus macaque, is a cercopithecine primate native to Southeast Asia" .
+ex:species_crab-eating_macaque ex:relatedTo "As a synanthropic species, the crab-eating macaque thrives near human settlements and in secondary forests" .
+ex:species_crab-eating_macaque ex:relatedTo "The crab-eating macaque has developed attributes and roles assigned to them by humans, ranging from cultural perceptions as being smart and adaptive, to being sacred animals, being regarded as vermin and pests, and becoming resources in modern biomedical research" .
+ex:species_crab-eating_macaque ex:relatedTo "Crab-eating macaques are omnivorous and frugivorous" .
+ex:species_crab-eating_macaque ex:hasDiet ex:diet_frugivore .
+ex:diet_frugivore rdfs:label "frugivore" .
+ex:species_crab-eating_macaque ex:hasDiet ex:diet_omnivore .
+ex:diet_omnivore rdfs:label "omnivore" .
+ex:species_olive_baboon ex:source "Wikidata:Q208561" .
+ex:species_olive_baboon ex:scientificName "Papio anubis" .
+ex:species_olive_baboon ex:relatedTo "Q7432" .
+ex:species_olive_baboon ex:isKindOf "Q159429" .
+ex:species_olive_baboon ex:relatedTo "Q211005" .
+ex:species_olive_baboon ex:image "https://commons.wikimedia.org/wiki/Special:FilePath/Olive%20baboon%20Ngorongoro.jpg" .
+ex:species_olive_baboon ex:relatedTo "Females gain protection from threats to themselves and their infants (if they have any)" .
+ex:species_olive_baboon ex:relatedTo "While infanticide is a reproductive strategy in males, it is costly for females, which would also explain why infanticide is a rare occurrence in olive baboons yet can be the principal cause of infant mortality in many other baboon subspecies: high-ranking females can simply rebuff a male threatening her infant, making infant-targeted aggression a reproductive disadvantage in olive baboons" .
+ex:species_olive_baboon ex:relatedTo "A male disperses, or leaves his natal group and joins another group, after reaching sexual maturity" .
+ex:species_olive_baboon ex:hasDiet ex:diet_folivore .
+ex:diet_folivore rdfs:label "folivore" .
+ex:species_olive_baboon ex:relatedTo "Higher dominance means better access to mating and earlier access to food, so naturally a great deal of fighting over rank occurs, with younger males constantly trying to rise in position" .
+ex:species_hamadryas_baboon ex:source "Wikidata:Q189484" .
+ex:species_hamadryas_baboon ex:scientificName "Papio hamadryas" .
+ex:species_hamadryas_baboon ex:relatedTo "Q7432" .
+ex:species_hamadryas_baboon ex:isKindOf "Q159429" .
+ex:species_hamadryas_baboon ex:relatedTo "Q211005" .
+ex:species_hamadryas_baboon ex:image "https://commons.wikimedia.org/wiki/Special:FilePath/Hamadryas%20baboon%20%28Papio%20hamadryas%29%20female.jpg" .
+ex:species_hamadryas_baboon ex:relatedTo "Like all baboons, the hamadryas baboon is omnivorous and is adapted to its relatively dry habitat" .
+ex:species_hamadryas_baboon ex:hasDiet ex:diet_omnivore .
+ex:diet_omnivore rdfs:label "omnivore" .
+ex:species_hamadryas_baboon ex:relatedTo "During the wet seasons, the baboon feeds on a variety of foods, including blossoms, fruits, seeds, grasses, rhizomes, corms, wild roots, tubers, bark, tree gums and leaves from acacia trees" .
+ex:species_hamadryas_baboon ex:hasDiet ex:diet_frugivore .
+ex:diet_frugivore rdfs:label "frugivore" .
+ex:species_hamadryas_baboon ex:hasDiet ex:diet_folivore .
+ex:diet_folivore rdfs:label "folivore" .
+ex:species_hamadryas_baboon ex:hasDiet ex:diet_granivore .
+ex:diet_granivore rdfs:label "granivore" .
+ex:species_hamadryas_baboon ex:hasDiet ex:diet_gumivore .
+ex:diet_gumivore rdfs:label "gumivore" .
+ex:species_hamadryas_baboon ex:relatedTo "During the dry season, the baboons eat leaves of the Dobera glabra and sisal leaves" .
+ex:species_hamadryas_baboon ex:relatedTo "Hamadryas baboons also eat eggs, insects, spiders, worms, scorpions, reptiles, birds, and small mammals, including antelope" .
+ex:species_hamadryas_baboon ex:hasDiet ex:diet_insectivore .
+ex:diet_insectivore rdfs:label "insectivore" .
+ex:species_Lar_Gibbon ex:source "Wikidata:Q208043" .
+ex:species_Lar_Gibbon ex:scientificName "Hylobates lar" .
+ex:species_Lar_Gibbon ex:relatedTo "Q7432" .
+ex:species_Lar_Gibbon ex:isKindOf "Q878467" .
+ex:species_Lar_Gibbon ex:relatedTo "Q96377276" .
+ex:species_Lar_Gibbon ex:image "https://commons.wikimedia.org/wiki/Special:FilePath/Hylobates%20lar%20-%20Kaeng%20Krachan%20WB.jpg" .
+ex:species_Lar_Gibbon ex:relatedTo "== Distribution and habitat ==  Lar gibbons have the greatest north-south range of any of the gibbon species" .
+ex:species_Lar_Gibbon ex:relatedTo "syndactylus), pileated gibbons (Hylobates pileatus), purple-faced langurs (Trachypithecus spp" .
+ex:species_Lar_Gibbon ex:relatedTo "== Diet and dentition ==  The lar gibbon is considered frugivorous with fruit constituting 50% of its diet, but leaves (29%) are a substantial part, with insects (13%) and flowers (9%) forming the remainder" .
+ex:species_Lar_Gibbon ex:hasDiet ex:diet_insectivore .
+ex:diet_insectivore rdfs:label "insectivore" .
+ex:species_Lar_Gibbon ex:hasDiet ex:diet_frugivore .
+ex:diet_frugivore rdfs:label "frugivore" .
+ex:species_Lar_Gibbon ex:hasDiet ex:diet_folivore .
+ex:diet_folivore rdfs:label "folivore" .
+ex:species_Lar_Gibbon ex:relatedTo "In the wild, lar gibbons will eat a large variety of foods, including figs and other small, sweet fruits, liana fruit, tree fruit and berries, as well as young leaves, buds and flowers, new shoots, vines, vine shoots, and insects, including mantids and wasps, and even birds' eggs" .
+ex:species_common_marmoset ex:source "Wikidata:Q838947" .
+ex:species_common_marmoset ex:scientificName "Callithrix jacchus" .
+ex:species_common_marmoset ex:relatedTo "Q7432" .
+ex:species_common_marmoset ex:isKindOf "Q384345" .
+ex:species_common_marmoset ex:relatedTo "Q211005" .
+ex:species_common_marmoset ex:image "https://commons.wikimedia.org/wiki/Special:FilePath/Wei%C3%9Fb%C3%BCschelaffe%20%28Callithrix%20jacchus%29.jpg" .
+ex:species_common_marmoset ex:relatedTo "Other Callithrix traits shared include enlarged, chisel-shaped incisors and ceca specialized for their diet" .
+ex:species_common_marmoset ex:relatedTo "=== Diet === The common marmoset's claw-like nails, incisor shape, and gut specialization reflect their unique diet, which is primarily made of plant exudates and insects" .
+ex:species_common_marmoset ex:hasDiet ex:diet_insectivore .
+ex:diet_insectivore rdfs:label "insectivore" .
+ex:species_common_marmoset ex:hasDiet ex:diet_herbivore .
+ex:diet_herbivore rdfs:label "herbivore" .
+ex:species_common_marmoset ex:relatedTo "From 20 to 70% of the marmoset's feeding behavior includes eating exudates" .
+ex:species_common_marmoset ex:relatedTo "They rely on these foods particularly between January and April, when fruit is not abundant" .
+ex:species_common_marmoset ex:hasDiet ex:diet_frugivore .
+ex:diet_frugivore rdfs:label "frugivore" .
+ex:species_Saimiri_sciureus ex:source "Wikidata:Q476930" .
+ex:species_Saimiri_sciureus ex:scientificName "Saimiri sciureus" .
+ex:species_Saimiri_sciureus ex:relatedTo "Q7432" .
+ex:species_Saimiri_sciureus ex:isKindOf "Q309200" .
+ex:species_Saimiri_sciureus ex:relatedTo "Q211005" .
+ex:species_Saimiri_sciureus ex:image "https://commons.wikimedia.org/wiki/Special:FilePath/Brazilian%20Squirrel%20monkey-%20Bonnet%20House%20%284233828740%29.jpg" .
+ex:species_Saimiri_sciureus ex:relatedTo "sciureus, should also be treated as a separate species" .
+ex:species_Saimiri_sciureus ex:relatedTo "The Guianan squirrel monkey's diet includes insects, seeds, fruit, young leaves, flowers, gum, shoots, nectar, spiders, lizards and bird eggs" .
+ex:species_Saimiri_sciureus ex:hasDiet ex:diet_nectarivore .
+ex:diet_nectarivore rdfs:label "nectarivore" .
+ex:species_Saimiri_sciureus ex:hasDiet ex:diet_insectivore .
+ex:diet_insectivore rdfs:label "insectivore" .
+ex:species_Saimiri_sciureus ex:hasDiet ex:diet_frugivore .
+ex:diet_frugivore rdfs:label "frugivore" .
+ex:species_Saimiri_sciureus ex:hasDiet ex:diet_folivore .
+ex:diet_folivore rdfs:label "folivore" .
+ex:species_Saimiri_sciureus ex:hasDiet ex:diet_granivore .
+ex:diet_granivore rdfs:label "granivore" .
+ex:species_Saimiri_sciureus ex:hasDiet ex:diet_gumivore .
+ex:diet_gumivore rdfs:label "gumivore" .
+ex:species_Saimiri_sciureus ex:relatedTo "On at least one occasion one was seen eating a bat, although it does not appear to hunt bats as often as the related Central American squirrel monkey" .
+ex:species_ring-tailed_lemur ex:source "Wikidata:Q185385" .
+ex:species_ring-tailed_lemur ex:scientificName "Lemur catta" .
+ex:species_ring-tailed_lemur ex:relatedTo "Q7432" .
+ex:species_ring-tailed_lemur ex:isKindOf "Q2340126" .
+ex:species_ring-tailed_lemur ex:relatedTo "Q96377276" .
+ex:species_ring-tailed_lemur ex:image "https://commons.wikimedia.org/wiki/Special:FilePath/Lemur%20catta%20001.jpg" .
+ex:species_ring-tailed_lemur ex:relatedTo "Q1019" .
+ex:species_ring-tailed_lemur ex:relatedTo "It is omnivorous, as well as the most adapted to living terrestrially of the extant lemurs" .
+ex:species_ring-tailed_lemur ex:hasDiet ex:diet_omnivore .
+ex:diet_omnivore rdfs:label "omnivore" .
+ex:species_ring-tailed_lemur ex:relatedTo "Mutual grooming is another vital aspect of lemur socialization (as with all primates), reaffirming social and familial connections, while also helping rid each other of any potential insects" .
+ex:species_ring-tailed_lemur ex:hasDiet ex:diet_insectivore .
+ex:diet_insectivore rdfs:label "insectivore" .
+ex:species_ring-tailed_lemur ex:relatedTo "Despite adapting to and breeding easily under captive care (and being the most popular species of lemur in zoos worldwide, with more than 2,000 captive-raised individuals), the wild population of ring-tailed lemur is listed as endangered by the IUCN Red List, due to habitat destruction, local hunting for bushmeat and the exotic pet trade" .
+ex:species_ring-tailed_lemur ex:hasDiet ex:diet_carnivore .
+ex:diet_carnivore rdfs:label "carnivore" .
+ex:species_ring-tailed_lemur ex:relatedTo "Subsequent evolutionary radiation and speciation has created the diversity of Malagasy lemurs seen today" .
+ex:species_golden_snub-nosed_monkey ex:source "Wikidata:Q756080" .
+ex:species_golden_snub-nosed_monkey ex:scientificName "Rhinopithecus roxellana" .

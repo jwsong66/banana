@@ -1,0 +1,25 @@
+THIS IS A PLACEHOLDER FILE
+
+The real Docker image tarball for neo4j:5.14 must be produced on a machine
+that can access Docker Hub and then transferred here.
+
+To create the real tar on a machine with internet access, run one of:
+
+# Bash
+# cd /path/to/repo/scripts
+# bash pull-and-save-neo4j.sh
+
+# PowerShell (Windows)
+# cd C:\path\to\repo\scripts
+# .\pull-and-save-neo4j.ps1
+
+After generating `neo4j_5.14.tar`, replace this placeholder with the real file
+(or copy the real file to this path), then run:
+
+# PowerShell on this machine
+# .\scripts\load-and-start-neo4j.ps1 -TarPath .\neo4j_5.14.tar
+
+# Or Bash
+# ./scripts/load-and-start-neo4j.sh neo4j_5.14.tar
+
+Note: This placeholder will NOT work with `docker load`.
