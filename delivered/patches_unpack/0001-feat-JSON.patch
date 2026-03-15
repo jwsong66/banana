@@ -1,0 +1,920 @@
+From edf46947e153376d4211edca6a6272fc08662384 Mon Sep 17 00:00:00 2001
+From: jwsong66 <jwsong66@users.noreply.github.com>
+Date: Sun, 15 Mar 2026 22:40:33 +0800
+Subject: [PATCH] =?UTF-8?q?feat:=20=E6=89=A9=E5=B1=95=E4=B8=AD=E5=9B=BD?=
+ =?UTF-8?q?=E7=81=B5=E9=95=BF=E7=B1=BB=E7=9F=A5=E8=AF=86=E5=9B=BE=E8=B0=B1?=
+ =?UTF-8?q?=EF=BC=8C=E4=BF=AE=E5=A4=8D=20JSON=20=E5=B9=B6=E6=B7=BB?=
+ =?UTF-8?q?=E5=8A=A0=E7=89=A9=E7=A7=8D=E6=9D=A1=E7=9B=AE?=
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+---
+ .../app/api/__pycache__/game.cpython-38.pyc   | Bin 17313 -> 18873 bytes
+ backend/app/api/game.py                       | 264 +++++++++++++-----
+ backend/banana_adventure.db                   | Bin 98304 -> 102400 bytes
+ backend/scraper_primates_china.py             |   9 +-
+ backend/seeds_zh.txt                          |   4 +
+ knowledge_graph_primate.csv                   |  21 ++
+ knowledge_graph_primate.json                  | 128 +++++++++
+ 7 files changed, 348 insertions(+), 78 deletions(-)
+
+diff --git a/backend/app/api/__pycache__/game.cpython-38.pyc b/backend/app/api/__pycache__/game.cpython-38.pyc
+index 165bb9273a6f164911e001259bcd7b3f2a1444e2..504e23dd20fd814615b195c258f908b5cb15d425 100644
+GIT binary patch
+delta 7930
+zcmcIpd2m$6nSbxiyt!wjkwy}_g%F_O(8Vbb80@UTM`Q?K@E9zQ^gYB_bI~*6kVhVj
+zAm9TKZX9Ey7%6cM*}*0jiQ|+FCf;m$uf%Kb*4DmVZ>Ze}TUA^8$Ht^mq_%3muV>JV
+zR1ywJ*7EzkulwuQ{dIq555vdgcew1@=5*R5{O`YC{c)hX@3gB-X)v8$RF#w^Fn}>=
+z3YmRoL90Pa$m+8qErBU$^V!7P?z4-x!{@-aIp_>IeNI`@j9>vP*iI-u7Yu_P97kkd
+z4txuo;6f@Fav&GnkO%qT=`uh86e3*&v!EDCussWsrBDXtP!W)!a?k=*IB+&pLn+L`
+z-Wu$kJ7|V^;DPy2i@jc0FlfRL7Y>?G>_xB`>YyGPu%{84kXiyuVHqqRRA2?H6z^tO
+zMQ<Fj8d_itezz9CxeM08dbk_zNp>0GE6Dl_XdN_nDPrOcuo3Qs`%u#R@v{fut4O!O
+zgRluUWBWne#n-TBOIqZuIBpv}1l!?3<Zegqj;y&J1|K{EJ5jVe<nDq;k#2{_zz-eR
+z?t~<O2D@>OT{z7i2*Bgejf?;Q1hb|IK^P(sg$5zgUSLSYAPzmS4@dWO$tdQ28V?8H
+zemID&UU*_qO>ZbMsQTPmZolNq)A9xsR-(Cw^0mBSS(cJo4t9Gq4|YGGd4>vxrLRc4
+z%62NgLSK<qsJXk%$f?tcG`CjRA`K{e>onKUEa)4SH%Ra#B#%gt)YN`Mzw9d(oI`^1
+z6dXp*;WVd2aQX%32pmPu(KIJnDp+3^tYdH-S;y0?GQoLTaGrr@k@IYtQ!Y5q3C;;P
+ziJX&ZPKDr{5}W}zjhxeIPNm>HFE|{|Am<Emf+%;DV5Q`KVMe*XF-h)hv0t1~?6Z@_
+zK3!LFdw-kWufEKO?!<-A-~Q}AbSEy9{D1JFJ8_}ppXNgu(|>73(|>tJ6FLV+$zN{S
+zezpw_&S*p5oNPl`rvJ)}rhk4$(=Qmx*gly)n6^mXZ}VKWq)^eVZT^rJi~2h?-SRap
+z7U^M~8sDhaI=r%O0e@VJ2SOT;s*8A=<?Z{WZYz5&o|7<xu~_Pt!!|*yME6+|7VI|_
+zONi!TDf%H$+lti3VC#~=KB)Ft6UHG2IIv&ko2=zYXR$OOv%+}pkUL=qYz@m{1*AU5
+zb}3w9l;U~aHsmjtCHkZOho!KxLyG6)Xt653UAUqhau6N(&J`^;%^U3i8}{T0I*dsx
+zf6(0LOjyBFEDd=Q&S9DVmvx0n!qX^d<1gC6t-2BbU5y9gL5<llaq5!pVA_5^gZ9oy
+zARJ>dc8;jbg)f#vK%<x&LAUPh(PHsHBpl=O?4wED9EpmS?!3ilj~|R`*-h<0Tz7Rw
+z7}GlA?f!6Vzs7V^6c>uebh~yS8uW+#G{=Zptf(7l0#-;%dI*XLW)Tz<<Rf?sbR`ng
+zjeND^hP;Y5I(ONf*d6mBNHTxP`LNtF`WxqGa?*hvYzacITK9M?5@t&U-4oxvcqQpx
+z3wK5!5bk31eQL+F`_#5`iJI6u%cCYO&k6`i5p+}Mo=BiGB`!*idz~b7og|G@agq|f
+z1SzkZl~G4IK?Ol2K^4Jlek8Xh=|xgE1|xo83#qr3+J-JI&K6N~F@o3bvjw$%S}@iQ
+z0mg8Z)FyRxcNh&_Ozu;5@6nBD+kT%pxG&fq?g_DFG;jq$Gr_6}SdElkNNcw9`EIwo
+zfj7IiS?|T(aXJpZvgX10Y%NkgTb%W1?YsTKn5Nry2ZF)&4pd<GIH{`F(73pf^O{B6
+zZfR24I{NZT&E`5`NOW8?YE@T58U*|_K@)GD`$XlGPo~&F8~<ePM!Rm^7zqW!0q|?Q
+zbYA_u+kWFUrR|wV=Xp$I%PgNiGcREqCnfY6nox4n{P$}nPok?)e}Kg@=0^jY_}Kg{
+z>cvafUm4_0wNIHyt>XrMskT$?H7r@&I9lXAC#&O4*v;Qs@Zs#KQwHK%D3)#3qc1J=
+z$jbPp(Ki>ZksBrt&n)d#*?lCoiC{YcnLG3IQ|`lZ8|QW5<cMuLrxpIpHsfHgl9^&_
+zt2gCvQ(RmO)Ga;XV5GBK1D~}s5{d@3xCSFKYsE=M47yU+pv&F5yl=7z<w&}%B^Zds
+z>65j8De*{sF<+Ixq=7v~-^sc$rUiFT{zejWet`TKZA_9aHq&qU`TUjjv{u$wVXS1Q
+ztP|lXJ~0KsqKI~HA%C*EkiS)O9=z5z-Hg#b=I_#OQ1}`<Iy!b@`1;^$*Pp&TcKqV_
+z88qps=R|HjVw|?uz{1EBVlrBB#K5Bbqtb$k$?hWt{3G&X6elnW8Or9@Go+^7!#-qu
+zjL)q-P`kGb_fW*6Wsz-OV;kF#T{md1v3C!Reec=yE{+e3J#&8iL+lpwjwmcjbl<Ix
+z)M~<?jnPOf{vXH?i=af&@`C0V4U7}?5F8=MY$S8Yhmdg%pIZVR;+M;p@N3Pryr5#9
+zT*X@|K7BMUfeWO5L!T?*!~|wcxCrB>A#=ioDNw;Xk~*vmE3y=~B-Df{ZcR8K*CT<u
+zUr9J2Z_wB;V_M2beWmh3Ol+DRz;)R{zM$%^CgBVu6>fA7b&Keg5m;>0)&hafl+pc<
+z#LrbNmGk*WRf|04o|wkk10Yh@IMC-N?wP$jX=4UzP^3-iRcM&Pt8T_X>yO77GgHgu
+z2WS_wq%tGvUsqYACk)=4%*pHKsQ;jd*vDzgCkZ&g85-}HNR1(Xls3>R>9Sup?8P)}
+zz>TvPXy`Wx1_&naPN?W}?2k1dNQzB%$Trz1I}~12UA{|kVB4eI%-zz{5emc~psY|w
+zif_XVK1JCUnteu%A4BeSd}2lfi=xQv7(ZCO40Z11pH!Fd9V=$>->fa*M_1%DDxl&e
+z(X?CHA|(t%1~7wVSm`syjYDceNf?Kfol2kDXG+LmEt2}oVB<euQCVZ}v&79<7g-WU
+zuqRY-4ywWcTy3e1lg0DeS>^R91HhKhTq=H1>}%b6gA#hm6~^9p?)vco+~t1WH>Y^D
+zC{G+6e(2KLH9reu=(1%rH)3Hg(tJYi8Gj}vv$Oo_%CZF`_KZGL;*c7Brc`C*Q-uNO
+z28}UpZmvvf#5DF`b2@$5F~r0c;1CJ*L%K?7%pvD07HnJOTtp+D@x<TnZ|2>T4zyW1
+zWJ5Sb)&dj$S<Hr!gTG~Dsf&7g=ZY9|wfS8)Ii@*bjy(!0SW#OxesWcLz5Rp<bz{LA
+z)yf7yO%TUHdW>7anXrIsP!T%GX=5jFK0be$H<<}VpS}Cjv5TjxCJZ_N;{zx|>b$;1
+zvVI!@1L+$?ze#WrLAO$U9gF)z(eW>E{0%Cg#@>GG^EWPzz4yZP=Pz78bNTZt=f-~e
+zU37D@0v(SXOGdziW{~P}mW-<kH45h}NR4S1r9*p^MY<S9eP-qBT1qJuW&-2OB*-@j
+zCd-wQ`zOSBonRWzTR=xl6&rb8`cEN^ru14(+LdqSeU-|WO=%I({~FK%XH*`$fYa5|
+z#1pP|fy<r^{O&a!OTF$kk)&@}anRVsQ=dI|Y3#zlO?xO3?$!=A)<v;ceFRxpdPYLn
+zNrgJkFQ}1Cd}TqCyq$L!%vM+jKUq+eq!Yl{x(|y$EMlhYj`Hhz5`qd;NpZ>e_rFH<
+zrhChtNOXPbn}?d}FdnwC8S~f`{PZrGgd!v6Vruu!tB>In^?qJm*gz>`^vYVZoE)jl
+za&tCeEUAj*ef*AHC7`{rpAmdOU?TXC;I9e(hTv}rwiEmv!QT^f5c~qcYsl0%Vo;B$
+z0bVV?G}eFW*FQNicH!*U;P=@<8vj=WZz1&X_h!{rvL6vi5$5wt7k>TDMGP;PY}wDT
+z!)wGaV=Qhg%?cxQfFez>vqaVM_Tt&w#F1N5M^33{fLQ-P@J|T3m1!YA)~u*RvN)eL
+zidWG+{uo9pBi?$Z4JHrBJh^UR>&<*p%%=2s)QpJoGaK0_IRAZ<jEs8tweqD3+s7*#
+zcJa-nb6WRfUpnCu<szU1OWk|&iRvYIf*?UKjTv?Gp@!0$Byw+KDpcYG_^;~kk`M99
+z#>M<sW$Sl})t{nS4^K?pKS7C=D8q}S)qBg#Bm+B&oo(#vlSgKTA40|fTFOXCZFF|U
+z7qXj))SR_ltS?%U?CFU)o|&LB6FrN46yQW{YLXPmB(djcoH&?SL{XGvCkcuOP9fm6
+zOAAGG)em?*Nu{vU#1ppsJW^hJx&Wagn^J+K3J(vuU8?ZtI4IuYUMK8Ks7Rp?U!tk9
+z$`JN4^@@E?E<xBiVyqw-BoLwS6{O~7Y7gB=*>b9OsaiP94b>~>vhzsZ=FI7&4~a7$
+zMv7mn?n|;)k=mNc;p9Zv!@f&E`I>zX0UcKCCQKc|r)IK%*Rw3(2RQmR(vS@Dh!Cd}
+zN&c_y<#G?t%iGLft=m<@fY#bg&_y5=p3!<Y_Wh2B>q{RB5;sH;nPwab``cUAAt`io
+zVSBOfHcmjod?B2GT=3DFPiflQ`j$oE!wn^K{{ZJQDg0XfTH#%FTmGFU7F(L>G>h=m
+zQ#S+U5Aml0g%35}Egu{G&ql7~{;|&FrA19B+m|_0DUQMG>JEJQRDTZyA|jNwwN6Rl
+zq(3yg9qYDs@kf@qmXZHW>vGO%YyKB$xS7AQta8UfA{P+|H_LdKXKE#JCmzNIc){|9
+z%1ntr#n#BdDijXOp&{j9LnJ|FP{u0B!OH0Pj7U&@&VSjwQenfR8&{a*hbhmb?u=Qf
+z^#IK!GM(@?G*w9?$JVXFHQ9Hl<NE}!5oA`K2)gYGZ*6XBNO{}P<UtwH$lG>J6-^ao
+z&S>GPJ#tb6$v5cpHwi8hh*0oDq9_BWw3{XSD0NaoW<Mr)o8TRS_XwsD^(YA-Dm8Ud
+zrDkx*{Bnz}kzK|QzoaPZpR@@~m8z&{_@*^mWiKD`tV-TTtG`chmEaMApAmdOK$d++
+z)e8G1een^&lr2$k876UTNJxfsc{X2VA7k@25#|cA&r>8Q;fvRvR+&ipzgYXb8b&`(
+zuzx1_7lJA4ks)5-Pp(@uhy5FpZC=;R*T;MLr|XI~JVvtw2p%U8@w){n{0GyH_Vmw_
+z^b29?XUxoUf)W-+vc1k%udlIq<u>|%HV>|^-RUd9OtcSwR*lt(8(g|2GNaEk!Fzmv
+zy!{r-LK2Yj*&G5dffWHS*wFwZso1>)VgCE|#YyXgfb22qo!Er9+s8HWlM<tXg&iUw
+z*Ao{mVba1R#JOgj;l!qNOG_vMJwa_Pxm&CSF&D3UbWOL2KZjy+7;LL-OZnV;b~Uas
+l$tKyR5a#0j!eOw;dAayF@lo-q#-{?GLVRpQbL%~4{|}NBUNry!
+
+delta 7844
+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
+VtDJ4e$AM2dJ{kB}xa)gu{|`5hL!JNt
+
+diff --git a/backend/app/api/game.py b/backend/app/api/game.py
+index 8ca93c7..2796468 100644
+--- a/backend/app/api/game.py
++++ b/backend/app/api/game.py
+@@ -1,49 +1,16 @@
+ from flask import jsonify, request
+-from flask_restx import Namespace, Resource, fields
++from flask_restx import Namespace, Resource
+ from ..services.user_service import user_service
+ from ..services.jwt_service import token_required
+ import os
+ import sqlite3
+ import json
++from datetime import datetime
+ 
+ api = Namespace('game', description='游戏相关操作')
+ 
+-# 示例关卡和题目数据（可替换为数据库）
+-LEVELS = {
+-    1: {
+-        'id': 1,
+-        'title': '灵长类动物入门',
+-        'description': '了解什么是灵长类动物',
+-        'reward_coins': 20,
+-        'questions': [
+-            {'id': '1-1', 'type': 'choice', 'question_text': '黑猩猩属于哪个科？', 'options': ['Hominidae', 'Felidae', 'Canidae'], 'correct_answer': 'Hominidae', 'points': 10},
+-            {'id': '1-2', 'type': 'true_false', 'question_text': '人类是灵长类动物的一种。', 'correct_answer': 'true', 'points': 10}
+-        ]
+-    },
+-    2: {
+-        'id': 2,
+-        'title': '猴科动物',
+-        'description': '认识各种猴子',
+-        'reward_coins': 30,
+-        'questions': [
+-            {'id': '2-1', 'type': 'choice', 'question_text': '长臂猿主要生活在哪个大陆？', 'options': ['亚洲', '非洲', '南美'], 'correct_answer': '亚洲', 'points': 10},
+-            {'id': '2-2', 'type': 'choice', 'question_text': '猴子通常以什么为食？', 'options': ['水果', '草', '肉'], 'correct_answer': '水果', 'points': 10}
+-        ]
+-    },
+-    3: {
+-        'id': 3,
+-        'title': '类人猿',
+-        'description': '探索我们的近亲',
+-        'reward_coins': 50,
+-        'questions': [
+-            {'id': '3-1', 'type': 'choice', 'question_text': '黑猩猩的学名是？', 'options': ['Pan troglodytes', 'Gorilla gorilla', 'Pongo pygmaeus'], 'correct_answer': 'Pan troglodytes', 'points': 20}
+-        ]
+-    }
+-}
+-
+ 
+ def load_levels_from_db(db_path=None):
+-    """如果存在本地 SQLite 数据库，从 `levels` 和 `questions` 表加载关卡数据并返回字典。"""
+     try:
+         base = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
+         db = db_path or os.path.join(base, 'banana_adventure.db')
+@@ -101,13 +68,6 @@ def load_levels_from_db(db_path=None):
+         return {}
+ 
+ 
+-# 尝试从数据库加载并覆盖默认 LEVELS（如果成功）
+-db_levels = load_levels_from_db()
+-if db_levels:
+-    LEVELS = db_levels
+-
+-
+-# 额外覆盖：优先使用 `backend/levels` 目录下的 JSON 文件（用于快速开发与手动编辑）
+ def load_levels_from_files(levels_dir=None):
+     try:
+         base = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
+@@ -157,40 +117,208 @@ def load_levels_from_files(levels_dir=None):
+         return {}
+ 
+ 
+-# 使用文件覆盖数据库（优先级：文件 > 数据库 > 内置）
++# 默认内置示例（会被文件或数据库覆盖）
++LEVELS = {
++    1: {
++        'id': 1,
++        'title': '看图认种',
++        'description': '通过图片识别常见灵长类物种的外形与学名',
++        'mechanics': ['choice','true_false','fill_blank'],
++        'reward_coins': 20,
++        'questions': [
++            {'id': '1-1', 'type': 'choice', 'question_text': '下列哪一个是黑猩猩的学名？', 'options': ['Pan troglodytes','Gorilla gorilla','Pongo pygmaeus'], 'correct_answer': 'Pan troglodytes', 'points': 10, 'explanation': '黑猩猩的学名为 Pan troglodytes。', 'media': {'image': '/media/species/chimp.png'}},
++            {'id': '1-2', 'type': 'true_false', 'question_text': '这张图片显示的是长臂猿。', 'correct_answer': 'false', 'points': 10, 'explanation': '图片为猕猴类，不是长臂猿。', 'media': {'image': '/media/species/sample2.png'}},
++            {'id': '1-3', 'type': 'fill_blank', 'question_text': '黑猩猩属于 ______ 科（填写学名所属科名）。', 'correct_answer': 'Hominidae', 'points': 10, 'explanation': '黑猩猩属于人科（Hominidae）。'}
++        ]
++    },
++    2: {
++        'id': 2,
++        'title': '栖息地拼图',
++        'description': '把生态要素拖放到合适栖息地，理解物种生态位',
++        'mechanics': ['drag','matching','multiple_choice'],
++        'reward_coins': 30,
++        'questions': [
++            {'id': '2-1', 'type': 'matching', 'question_text': '将动物与其典型栖息地配对', 'pairs': [{'left':'猕猴','right':'森林'},{'left':'长臂猿','right':'热带雨林'},{'left':'狒狒','right':'草原'}], 'points': 15, 'explanation': '配对题强调物种与其栖息地的匹配。'},
++            {'id': '2-2', 'type': 'drag', 'question_text': '把以下资源拖到热带雨林中（拖放水果、树冠、溪流）', 'options': ['水果','沙漠','溪流','树冠'], 'correct_answer': "['水果','溪流','树冠']", 'points': 15, 'explanation': '热带雨林通常有树冠层、丰富水果和水源。'}
++        ]
++    },
++    3: {
++        'id': 3,
++        'title': '行为侦探',
++        'description': '通过短视频或图片序列推断行为目的',
++        'mechanics': ['video','choice','short_answer'],
++        'reward_coins': 40,
++        'questions': [
++            {'id': '3-1', 'type': 'video', 'question_text': '观看视频并选择该行为最可能的目的', 'options': ['觅食','社交','求偶'], 'correct_answer': '觅食', 'points': 20, 'explanation': '视频显示个体在尝试获取食物。', 'media': {'video': '/media/videos/foraging1.mp4'}},
++            {'id': '3-2', 'type': 'choice', 'question_text': '若看到多个个体互相梳理毛发，这通常表示？', 'options': ['攻击','社交联系','觅食'], 'correct_answer': '社交联系', 'points': 20, 'explanation': '梳理毛发通常是建立/维护社交关系的行为。'}
++        ]
++    },
++    4: {
++        'id': 4,
++        'title': '演化之旅',
++        'description': '理解灵长类主要演化里程碑与谱系关系',
++        'mechanics': ['ordering','matching','choice'],
++        'reward_coins': 50,
++        'questions': [
++            {'id': '4-1', 'type': 'ordering', 'question_text': '将以下事件按时间先后排序：A. 猿类与猴类分化；B. 直立行走出现；C. 首次使用工具', 'items': ['A','B','C'], 'correct_answer': "['A','B','C']", 'points': 25, 'explanation': '示例顺序强调演化事件时间线。'},
++            {'id': '4-2', 'type': 'choice', 'question_text': '下列哪一特征对灵长类的手眼协调尤为重要？', 'options': ['抓握手','大脑体积小','嗅觉极强'], 'correct_answer': '抓握手', 'points': 25, 'explanation': '抓握手和视觉配合支持精细操作与树栖生活。'}
++        ]
++    },
++    5: {
++        'id': 5,
++        'title': '生态守护挑战',
++        'description': '模拟保护项目，综合决策与权衡',
++        'mechanics': ['simulation','multiple_choice','short_answer'],
++        'reward_coins': 80,
++        'questions': [
++            {'id': '5-1', 'type': 'multiple_choice', 'question_text': '你有有限预算，优先用于哪项以最大化种群恢复？', 'options': ['反偷猎','栖息地恢复','公众教育'], 'correct_answer': ['栖息地恢复'], 'points': 40, 'explanation': '长期来看栖息地恢复对种群恢复影响最大。'},
++            {'id': '5-2', 'type': 'short_answer', 'question_text': '简述一个可行的社区参与保护方案（40字以内）', 'points': 40, 'explanation': '开放题以评估综合理解与可行性。'}
++        ]
++    }
++}
++
++
++# 尝试从数据库或文件加载覆盖默认 LEVELS
+ file_levels = load_levels_from_files()
+ if file_levels:
+     LEVELS.update(file_levels)
+ 
+-
+-# 最终加载策略：优先使用文件，其次使用数据库，最后保留内置示例
+-try:
+-    # files already applied above; ensure any DB levels not covered by files are merged
+-    db_levels_final = load_levels_from_db()
+-    if db_levels_final:
+-        for k, v in db_levels_final.items():
+-            if k not in LEVELS:
+-                LEVELS[k] = v
+-except Exception:
+-    pass
++db_levels = load_levels_from_db()
++if db_levels:
++    for k, v in db_levels.items():
++        if k not in LEVELS:
++            LEVELS[k] = v
+ 
+ 
+ @api.route('/levels')
+ class GameLevels(Resource):
+     def get(self):
+-        """获取游戏关卡列表（根据用户解锁状态返回）"""
+-        # 简单返回当前示例关卡列表
+         return jsonify([
+-            { 'id': v['id'], 'title': v['title'], 'description': v['description'], 'reward_coins': v['reward_coins'], 'unlocked': True if v['id'] in [1,2] else False, 'completed': False }
++            {
++                'id': v['id'],
++                'title': v['title'],
++                'description': v['description'],
++                'reward_coins': v.get('reward_coins', 0),
++                'mechanics': v.get('mechanics', []),
++                'unlocked': True if v['id'] in [1,2] else False,
++                'completed': False
++            }
+             for k,v in LEVELS.items()
+         ])
+ 
+ 
++@api.route('/levels/<int:level_id>')
++class GameLevelDetail(Resource):
++    def get(self, level_id):
++        level = LEVELS.get(level_id)
++        if not level:
++            return {'message': '关卡未找到'}, 404
++        return jsonify({
++            'id': level['id'],
++            'title': level['title'],
++            'description': level['description'],
++            'questions': level['questions']
++        })
++
++
++@api.route('/levels/<int:level_id>/start')
++class StartLevel(Resource):
++    def post(self, level_id):
++        return {'message': '开始关卡成功'}, 200
++
++
++@api.route('/levels/<int:level_id>/submit')
++class SubmitLevel(Resource):
++    @token_required
++    def post(self, level_id):
++        payload = request.json or {}
++        answers = payload.get('answers', [])
++        level = LEVELS.get(level_id)
++        if not level:
++            return {'message': '关卡未找到'}, 404
++
++        total_points = 0
++        earned_points = 0
++        question_map = {q['id']: q for q in level['questions']}
++        for q in level['questions']:
++            total_points += q.get('points', 0)
++
++        for a in answers:
++            qid = a.get('question_id')
++            ans = a.get('answer')
++            q = question_map.get(qid)
++            if not q:
++                continue
++            if str(ans) == str(q.get('correct_answer')):
++                earned_points += q.get('points', 0)
++
++        pass_rate = (earned_points / total_points) if total_points > 0 else 0
++        passed = pass_rate >= 0.6
++
++        user_id = getattr(request, 'user_id', None)
++        if passed and user_id:
++            user_service.add_user_coins(user_id, level.get('reward_coins', 0))
++
++        return jsonify({'total_points': total_points, 'earned_points': earned_points, 'pass_rate': round(pass_rate*100,2), 'passed': passed})
++
++
++@api.route('/levels/<int:level_id>/complete')
++class CompleteLevel(Resource):
++    @token_required
++    def post(self, level_id):
++        user_id = getattr(request, 'user_id', None)
++        if not user_id:
++            return {'message': '未认证的用户'}, 401
++
++        level = LEVELS.get(level_id)
++        if not level:
++            return {'message': '关卡未找到'}, 404
++
++        reward = level.get('reward_coins', 0)
++        coins, err = user_service.add_user_coins(user_id, reward)
++
++        next_level_id = level_id + 1
++        next_unlocked = False
++        if next_level_id in LEVELS:
++            unlocked, uerr = user_service.add_unlocked_level(user_id, next_level_id)
++            if unlocked:
++                next_unlocked = True
++
++        return jsonify({
++            'message': '关卡完成',
++            'next_level_unlocked': next_unlocked,
++            'reward_coins': reward,
++            'badge_earned': True,
++            'user_coins': coins
++        })
++
++
++@api.route('/levels/<int:level_id>/media_progress')
++class MediaProgress(Resource):
++    @token_required
++    def post(self, level_id):
++        payload = request.json or {}
++        qid = payload.get('question_id')
++        percent = payload.get('percent')
++        watched_seconds = payload.get('watched_seconds')
++        total_seconds = payload.get('total_seconds')
++
++        if not qid:
++            return {'message': '缺少 question_id'}, 400
++
++        user_id = getattr(request, 'user_id', None)
++        if not user_id:
++            return {'message': '未认证的用户'}, 401
++
++        record, err = user_service.record_media_progress(user_id, qid, percent=percent, watched_seconds=watched_seconds, total_seconds=total_seconds, timestamp=datetime.utcnow().isoformat())
++        if err:
++            return {'message': err}, 500
++        return jsonify({'message': '已记录播放进度', 'record': record})
++
++
+ @api.route('/shop/avatars')
+-class ShopAvatars(Resource):
++class ShopAvatarsV2(Resource):
+     def get(self):
+-        """返回可购买的头像列表（示例数据）。"""
+-        # 示例静态头像数据，可后续改为数据库驱动
+         avatars = [
+             {'id': 1, 'name': '小猴子', 'image_url': 'monkey1.png', 'price': 50, 'rarity': 'common'},
+             {'id': 2, 'name': '探险家帽', 'image_url': 'hat_explorer.png', 'price': 120, 'rarity': 'rare'},
+@@ -200,15 +328,13 @@ class ShopAvatars(Resource):
+ 
+ 
+ @api.route('/shop/avatars/<int:avatar_id>/purchase')
+-class ShopPurchase(Resource):
++class ShopPurchaseV2(Resource):
+     @token_required
+     def post(self, avatar_id):
+-        """购买头像：从用户余额扣除并返回剩余香蕉币（简化实现）。"""
+         user_id = getattr(request, 'user_id', None)
+         if not user_id:
+             return {'message': '未认证的用户'}, 401
+ 
+-        # 查找示例头像
+         avatars = {
+             1: {'id': 1, 'name': '小猴子', 'image_url': 'monkey1.png', 'price': 50, 'rarity': 'common'},
+             2: {'id': 2, 'name': '探险家帽', 'image_url': 'hat_explorer.png', 'price': 120, 'rarity': 'rare'},
+@@ -218,30 +344,18 @@ class ShopPurchase(Resource):
+         if not avatar:
+             return {'message': '头像不存在'}, 404
+ 
+-        # 扣费（使用 add_user_coins 传入负值）
+         remaining, err = user_service.add_user_coins(user_id, -int(avatar['price']))
+         if err:
+             return {'message': err}, 400
+ 
+-        # 记录购买历史
+         purchased, perr = user_service.add_purchased_avatar(user_id, avatar_id)
+         if perr:
+-            # 回退扣费（简化）
+             user_service.add_user_coins(user_id, int(avatar['price']))
+             return {'message': '购买失败，未记录购买历史'}, 500
+ 
+         return jsonify({'message': '购买成功', 'avatar': avatar['image_url'], 'remaining_coins': remaining, 'purchased_avatars': purchased})
+ 
+ 
+-    # 最终覆盖点：确保模块加载结束后，`backend/levels` 中的文件可覆盖任意内置定义
+-    try:
+-        file_levels_final = load_levels_from_files()
+-        if file_levels_final:
+-            for k, v in file_levels_final.items():
+-                LEVELS[k] = v
+-    except Exception:
+-        pass
+-
+ 
+ 
+ @api.route('/levels/<int:level_id>')
+diff --git a/backend/banana_adventure.db b/backend/banana_adventure.db
+index b6788d2c9666c81324130dfd5b7773fc10c52360..906cc6f54cacc556ada93fbbe693aae24d2c9394 100644
+GIT binary patch
+delta 13999
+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
+
+delta 12529
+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
+Hg=YO1u7Cb@
+
+diff --git a/backend/scraper_primates_china.py b/backend/scraper_primates_china.py
+index 8571801..2e97dd0 100644
+--- a/backend/scraper_primates_china.py
++++ b/backend/scraper_primates_china.py
+@@ -187,7 +187,8 @@ class ChinaPrimatesKnowledgeGraph:
+                 "scientific_name": "Rhinopithecus roxellana",
+                 "status": "濒危 (EN)",
+                 "population": "8000-15000",
+-                "iucn_status": "Endangered"
++                "iucn_status": "Endangered",
++                "distribution": "四川、陕西、甘肃"
+             }
+         )
+         self.create_edge(golden_monkey_id, sichuan_golden_id, "包含物种", {"weight": 1})
+@@ -201,7 +202,8 @@ class ChinaPrimatesKnowledgeGraph:
+                 "scientific_name": "Rhinopithecus bieti",
+                 "status": "极危 (CR)",
+                 "population": "2000-3000",
+-                "iucn_status": "Critically Endangered"
++                "iucn_status": "Critically Endangered",
++                "distribution": "云南西北部"
+             }
+         )
+         self.create_edge(golden_monkey_id, yunnan_golden_id, "包含物种", {"weight": 1})
+@@ -215,7 +217,8 @@ class ChinaPrimatesKnowledgeGraph:
+                 "scientific_name": "Rhinopithecus brelichi",
+                 "status": "极危 (CR)",
+                 "population": "600-800",
+-                "iucn_status": "Critically Endangered"
++                "iucn_status": "Critically Endangered",
++                "distribution": "贵州（梵净山）"
+             }
+         )
+         self.create_edge(golden_monkey_id, guizhou_golden_id, "包含物种", {"weight": 1})
+diff --git a/backend/seeds_zh.txt b/backend/seeds_zh.txt
+index 0c419cb..b7a794f 100644
+--- a/backend/seeds_zh.txt
++++ b/backend/seeds_zh.txt
+@@ -3,3 +3,7 @@ https://zh.wikipedia.org/wiki/滇金丝猴
+ https://zh.wikipedia.org/wiki/猕猴
+ https://zh.wikipedia.org/wiki/台湾猕猴
+ https://zh.wikipedia.org/wiki/恒河猴
++https://zh.wikipedia.org/wiki/黔金丝猴
++https://zh.wikipedia.org/wiki/海南长臂猿
++https://zh.wikipedia.org/wiki/白眉长臂猿
++https://zh.wikipedia.org/wiki/藏酋猴
+diff --git a/knowledge_graph_primate.csv b/knowledge_graph_primate.csv
+index d66cc07..ef477d7 100644
+--- a/knowledge_graph_primate.csv
++++ b/knowledge_graph_primate.csv
+@@ -319,3 +319,24 @@ Pongo pygmaeus,gbif_canonicalName,Pongo pygmaeus,gbif
+ Pongo pygmaeus,gbif_key,5219532,gbif
+ Gorilla gorilla,gbif_canonicalName,Gorilla gorilla,gbif
+ Gorilla gorilla,gbif_key,2436441,gbif
++川金丝猴,distribution,四川、陕西、甘肃,scraper_china
++滇金丝猴,distribution,云南西北部,scraper_china
++黔金丝猴,distribution,贵州（梵净山）,scraper_china
++golden snub-nosed monkey,chinese_name,川金丝猴,scraper_china
++golden snub-nosed monkey,distribution,四川、陕西、甘肃,scraper_china
++Rhinopithecus bieti,chinese_name,滇金丝猴,scraper_china
++Rhinopithecus bieti,distribution,云南西北部,scraper_china
++Macaca mulatta,chinese_name,猕猴,scraper_china
++Macaca mulatta,distribution,全国大部分地区,scraper_china
++Tibetan macaque,chinese_name,藏酋猴,scraper_china
++Tibetan macaque,distribution,四川、云南、西藏、陕西,scraper_china
++Hainan black crested gibbon,chinese_name,海南长臂猿,scraper_china
++Hainan black crested gibbon,distribution,海南,scraper_china
++northern white-cheeked gibbon,chinese_name,白眉长臂猿,scraper_china
++northern white-cheeked gibbon,distribution,中国南部、越南北部,scraper_china
++北白颊长臂猿,distribution,广西,scraper_china
++北白颊长臂猿,chinese_name,北白颊长臂猿,scraper_china
++西黑冠长臂猿,distribution,云南,scraper_china
++西黑冠长臂猿,chinese_name,西黑冠长臂猿,scraper_china
++藏酒鼻猴,distribution,西藏,scraper_china
++藏酒鼻猴,chinese_name,藏酒鼻猴,scraper_china
+diff --git a/knowledge_graph_primate.json b/knowledge_graph_primate.json
+index 0f22e2c..6a8a364 100644
+--- a/knowledge_graph_primate.json
++++ b/knowledge_graph_primate.json
+@@ -1883,6 +1883,25 @@
+     "object": "folivore",
+     "source": "merged"
+   },
++  {
++    "subject": "川金丝猴",
++    "predicate": "distribution",
++    "object": "四川、陕西、甘肃",
++    "source": "scraper_china"
++  },
++  {
++    "subject": "滇金丝猴",
++    "predicate": "distribution",
++    "object": "云南西北部",
++    "source": "scraper_china"
++  },
++  {
++    "subject": "黔金丝猴",
++    "predicate": "distribution",
++    "object": "贵州（梵净山）",
++    "source": "scraper_china"
++  }
++  },
+   {
+     "subject": "Pan troglodytes",
+     "predicate": "gbif_canonicalName",
+@@ -1919,4 +1938,113 @@
+     "object": "2436441",
+     "source": "gbif"
+   }
++  ,
++  {
++    "subject": "golden snub-nosed monkey",
++    "predicate": "chinese_name",
++    "object": "川金丝猴",
++    "source": "scraper_china"
++  },
++  {
++    "subject": "golden snub-nosed monkey",
++    "predicate": "distribution",
++    "object": "四川、陕西、甘肃",
++    "source": "scraper_china"
++  },
++  {
++    "subject": "Rhinopithecus bieti",
++    "predicate": "chinese_name",
++    "object": "滇金丝猴",
++    "source": "scraper_china"
++  },
++  {
++    "subject": "Rhinopithecus bieti",
++    "predicate": "distribution",
++    "object": "云南西北部",
++    "source": "scraper_china"
++  },
++  {
++    "subject": "Macaca mulatta",
++    "predicate": "chinese_name",
++    "object": "猕猴",
++    "source": "scraper_china"
++  },
++  {
++    "subject": "Macaca mulatta",
++    "predicate": "distribution",
++    "object": "全国大部分地区",
++    "source": "scraper_china"
++  },
++  {
++    "subject": "Tibetan macaque",
++    "predicate": "chinese_name",
++    "object": "藏酋猴",
++    "source": "scraper_china"
++  },
++  {
++    "subject": "Tibetan macaque",
++    "predicate": "distribution",
++    "object": "四川、云南、西藏、陕西",
++    "source": "scraper_china"
++  },
++  {
++    "subject": "Hainan black crested gibbon",
++    "predicate": "chinese_name",
++    "object": "海南长臂猿",
++    "source": "scraper_china"
++  },
++  {
++    "subject": "Hainan black crested gibbon",
++    "predicate": "distribution",
++    "object": "海南",
++    "source": "scraper_china"
++  }
++  {
++    "subject": "northern white-cheeked gibbon",
++    "predicate": "chinese_name",
++    "object": "白眉长臂猿",
++    "source": "scraper_china"
++  },
++  {
++    "subject": "northern white-cheeked gibbon",
++    "predicate": "distribution",
++    "object": "中国南部、越南北部",
++    "source": "scraper_china"
++  },
++  {
++    "subject": "北白颊长臂猿",
++    "predicate": "distribution",
++    "object": "广西",
++    "source": "scraper_china"
++  },
++  {
++    "subject": "北白颊长臂猿",
++    "predicate": "chinese_name",
++    "object": "北白颊长臂猿",
++    "source": "scraper_china"
++  },
++  {
++    "subject": "西黑冠长臂猿",
++    "predicate": "distribution",
++    "object": "云南",
++    "source": "scraper_china"
++  },
++  {
++    "subject": "西黑冠长臂猿",
++    "predicate": "chinese_name",
++    "object": "西黑冠长臂猿",
++    "source": "scraper_china"
++  },
++  {
++    "subject": "藏酒鼻猴",
++    "predicate": "distribution",
++    "object": "西藏",
++    "source": "scraper_china"
++  },
++  {
++    "subject": "藏酒鼻猴",
++    "predicate": "chinese_name",
++    "object": "藏酒鼻猴",
++    "source": "scraper_china"
++  }
+ ]
+\ No newline at end of file
+-- 
+2.52.0.windows.1
+
