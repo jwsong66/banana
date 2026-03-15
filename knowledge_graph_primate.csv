@@ -319,3 +319,24 @@ Pongo pygmaeus,gbif_canonicalName,Pongo pygmaeus,gbif
 Pongo pygmaeus,gbif_key,5219532,gbif
 Gorilla gorilla,gbif_canonicalName,Gorilla gorilla,gbif
 Gorilla gorilla,gbif_key,2436441,gbif
+川金丝猴,distribution,四川、陕西、甘肃,scraper_china
+滇金丝猴,distribution,云南西北部,scraper_china
+黔金丝猴,distribution,贵州（梵净山）,scraper_china
+golden snub-nosed monkey,chinese_name,川金丝猴,scraper_china
+golden snub-nosed monkey,distribution,四川、陕西、甘肃,scraper_china
+Rhinopithecus bieti,chinese_name,滇金丝猴,scraper_china
+Rhinopithecus bieti,distribution,云南西北部,scraper_china
+Macaca mulatta,chinese_name,猕猴,scraper_china
+Macaca mulatta,distribution,全国大部分地区,scraper_china
+Tibetan macaque,chinese_name,藏酋猴,scraper_china
+Tibetan macaque,distribution,四川、云南、西藏、陕西,scraper_china
+Hainan black crested gibbon,chinese_name,海南长臂猿,scraper_china
+Hainan black crested gibbon,distribution,海南,scraper_china
+northern white-cheeked gibbon,chinese_name,白眉长臂猿,scraper_china
+northern white-cheeked gibbon,distribution,中国南部、越南北部,scraper_china
+北白颊长臂猿,distribution,广西,scraper_china
+北白颊长臂猿,chinese_name,北白颊长臂猿,scraper_china
+西黑冠长臂猿,distribution,云南,scraper_china
+西黑冠长臂猿,chinese_name,西黑冠长臂猿,scraper_china
+藏酒鼻猴,distribution,西藏,scraper_china
+藏酒鼻猴,chinese_name,藏酒鼻猴,scraper_china

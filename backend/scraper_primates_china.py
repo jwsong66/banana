@@ -187,7 +187,8 @@ class ChinaPrimatesKnowledgeGraph:
                 "scientific_name": "Rhinopithecus roxellana",
                 "status": "濒危 (EN)",
                 "population": "8000-15000",
-                "iucn_status": "Endangered"
+                "iucn_status": "Endangered",
+                "distribution": "四川、陕西、甘肃"
             }
         )
         self.create_edge(golden_monkey_id, sichuan_golden_id, "包含物种", {"weight": 1})
@@ -201,7 +202,8 @@ class ChinaPrimatesKnowledgeGraph:
                 "scientific_name": "Rhinopithecus bieti",
                 "status": "极危 (CR)",
                 "population": "2000-3000",
-                "iucn_status": "Critically Endangered"
+                "iucn_status": "Critically Endangered",
+                "distribution": "云南西北部"
             }
         )
         self.create_edge(golden_monkey_id, yunnan_golden_id, "包含物种", {"weight": 1})
@@ -215,7 +217,8 @@ class ChinaPrimatesKnowledgeGraph:
                 "scientific_name": "Rhinopithecus brelichi",
                 "status": "极危 (CR)",
                 "population": "600-800",
-                "iucn_status": "Critically Endangered"
+                "iucn_status": "Critically Endangered",
+                "distribution": "贵州（梵净山）"
             }
         )
         self.create_edge(golden_monkey_id, guizhou_golden_id, "包含物种", {"weight": 1})

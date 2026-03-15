@@ -1884,6 +1884,25 @@
     "source": "merged"
   },
   {
+    "subject": "川金丝猴",
+    "predicate": "distribution",
+    "object": "四川、陕西、甘肃",
+    "source": "scraper_china"
+  },
+  {
+    "subject": "滇金丝猴",
+    "predicate": "distribution",
+    "object": "云南西北部",
+    "source": "scraper_china"
+  },
+  {
+    "subject": "黔金丝猴",
+    "predicate": "distribution",
+    "object": "贵州（梵净山）",
+    "source": "scraper_china"
+  }
+  },
+  {
     "subject": "Pan troglodytes",
     "predicate": "gbif_canonicalName",
     "object": "Pan troglodytes",
@@ -1918,5 +1937,114 @@
     "predicate": "gbif_key",
     "object": "2436441",
     "source": "gbif"
+  }
+  ,
+  {
+    "subject": "golden snub-nosed monkey",
+    "predicate": "chinese_name",
+    "object": "川金丝猴",
+    "source": "scraper_china"
+  },
+  {
+    "subject": "golden snub-nosed monkey",
+    "predicate": "distribution",
+    "object": "四川、陕西、甘肃",
+    "source": "scraper_china"
+  },
+  {
+    "subject": "Rhinopithecus bieti",
+    "predicate": "chinese_name",
+    "object": "滇金丝猴",
+    "source": "scraper_china"
+  },
+  {
+    "subject": "Rhinopithecus bieti",
+    "predicate": "distribution",
+    "object": "云南西北部",
+    "source": "scraper_china"
+  },
+  {
+    "subject": "Macaca mulatta",
+    "predicate": "chinese_name",
+    "object": "猕猴",
+    "source": "scraper_china"
+  },
+  {
+    "subject": "Macaca mulatta",
+    "predicate": "distribution",
+    "object": "全国大部分地区",
+    "source": "scraper_china"
+  },
+  {
+    "subject": "Tibetan macaque",
+    "predicate": "chinese_name",
+    "object": "藏酋猴",
+    "source": "scraper_china"
+  },
+  {
+    "subject": "Tibetan macaque",
+    "predicate": "distribution",
+    "object": "四川、云南、西藏、陕西",
+    "source": "scraper_china"
+  },
+  {
+    "subject": "Hainan black crested gibbon",
+    "predicate": "chinese_name",
+    "object": "海南长臂猿",
+    "source": "scraper_china"
+  },
+  {
+    "subject": "Hainan black crested gibbon",
+    "predicate": "distribution",
+    "object": "海南",
+    "source": "scraper_china"
+  }
+  {
+    "subject": "northern white-cheeked gibbon",
+    "predicate": "chinese_name",
+    "object": "白眉长臂猿",
+    "source": "scraper_china"
+  },
+  {
+    "subject": "northern white-cheeked gibbon",
+    "predicate": "distribution",
+    "object": "中国南部、越南北部",
+    "source": "scraper_china"
+  },
+  {
+    "subject": "北白颊长臂猿",
+    "predicate": "distribution",
+    "object": "广西",
+    "source": "scraper_china"
+  },
+  {
+    "subject": "北白颊长臂猿",
+    "predicate": "chinese_name",
+    "object": "北白颊长臂猿",
+    "source": "scraper_china"
+  },
+  {
+    "subject": "西黑冠长臂猿",
+    "predicate": "distribution",
+    "object": "云南",
+    "source": "scraper_china"
+  },
+  {
+    "subject": "西黑冠长臂猿",
+    "predicate": "chinese_name",
+    "object": "西黑冠长臂猿",
+    "source": "scraper_china"
+  },
+  {
+    "subject": "藏酒鼻猴",
+    "predicate": "distribution",
+    "object": "西藏",
+    "source": "scraper_china"
+  },
+  {
+    "subject": "藏酒鼻猴",
+    "predicate": "chinese_name",
+    "object": "藏酒鼻猴",
+    "source": "scraper_china"
   }
 ]
